@@ -22,8 +22,12 @@ import { sidereusNuncius } from './sidereus-nuncius';
 import { elColoquioDeLosPerros } from './el-coloquio-de-los-perros';
 import { aRoomOfOnesOwn } from './a-room-of-ones-own';
 import { theoryOfTheLeisureClass } from './theory-of-the-leisure-class';
+import { valuePriceAndProfit } from './value-price-and-profit';
+import { grundrisseAuswahl } from './grundrisse-auswahl';
 
 export const books: BookMeta[] = [
+  valuePriceAndProfit,
+  grundrisseAuswahl,
   rashomonShortStories,
   aRoomOfOnesOwn,
   sidereusNuncius,

@@ -17,12 +17,12 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s3-01',
             anchor: '穷人的庇护所与弃儿的避难城',
-            content: '16 至 17 世纪初，塞维利亚凭借王室西印度贸易署（Casa de la Contratación，1503 年设立）与商会交易所（Casa Lonja de Mercaderes，1598 年启用）对美洲航运及白银贸易的垄断特权，由内河港口跃升为人口逾十二万的伊比利亚第一大都会。美洲贵金属的汇入、远洋船队的补给需求与豪商巨贾的消费，吸引了欧洲各地银行家以及西班牙破产农夫、退伍兵卒与流浪汉涌入；城市人口高度流动且彼此陌生，当时西谚遂有「塞维利亚是孤儿与穷人的慈母」之称。'
+            content: '16 至 17 世纪初，塞维利亚凭王室西印度贸易署（Casa de la Contratación，1503 年设）与商会交易所（Lonja，1598 年启用）垄断美洲航运与白银贸易，跃居人口逾十二万的西班牙第一大城。五方杂处、人口高度流动，当时西谚遂称塞维利亚为「孤儿与穷人的慈母」。'
           },
           {
             id: 'g-ecp-s3-02',
             anchor: '伊索的那则寓言',
-            content: '原文拼作 **Isopo**，沿用西班牙早期印本《插图伊索寓言集》（Isopete historiado，1489）的传统译名。此处指《驴与哈巴狗》（佩里索引第 91 则）：驴子见主人的宠犬常跳上主人膝头摇尾舔脸并获赐佳肴，便挣断缰绳闯入厅堂，扬起前蹄搭上主人双肩引颈嘶鸣，仆役惊呼救主，将其乱棒痛殴拴回槽头。'
+            content: '原文拼作 Isopo，沿用西班牙早期印本《插图伊索寓言集》（Isopete historiado，1489）的通行译名。此处指《驴与哈巴狗》（佩里索引第 91 则）：驴子见小宠犬跃上主人膝头讨喜获赏，遂挣脱缰绳将前蹄搭上主人双肩引颈嘶鸣，反被仆役乱棒痛打。'
           },
         ]
       },
@@ -50,7 +50,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s3-03',
             anchor: '跳恰空舞',
-            content: '恰空舞（chacona）于 16 世纪末由西属美洲殖民地传入塞维利亚与加的斯等港口，最初绝非后世巴洛克器乐中庄重肃穆的变奏舞曲，而是一种伴以响板、急促扭胯摆臀并配唱挑逗俚曲的狂放市井歌舞。耶稣会神学家胡安·德·马里亚纳在《论公众娱乐》（De spectaculis，1609）中曾专章痛斥其败坏礼俗，贵族绅士若亲自下场精擅此舞，在当时被视为有失体统。'
+            content: '恰空舞（chacona）于 16 世纪末自西属美洲传入安达卢西亚港口，最初并非后世巴洛克器乐中的庄重变奏舞曲，而是伴以响板、扭胯摆臀并配唱挑逗俚曲的狂放市井歌舞；耶稣会士胡安·德·马里亚纳《论公众娱乐》（De spectaculis，1609）曾专章斥其伤风败俗。'
           },
         ]
       },
@@ -64,7 +64,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s3-04',
             anchor: '名叫「书袋」的皮夹',
-            content: '西语原文为 **vademécum**，源自拉丁语短语 **vade mecum**（意为「随我同行」）。16 至 17 世纪西班牙文法学堂与大学中，学童用来盛放课本、练习册、鹅毛笔与纸张并系有布带的硬皮书夹或书袋通称此名。'
+            content: '原文 vademécum 源自拉丁语 vade mecum（「随我同行」），16 至 17 世纪西班牙学堂中专指学童盛放课本、纸笔并系有布带的硬皮书夹。'
           },
         ]
       },
@@ -78,7 +78,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s3-05',
             anchor: '胸前佩上那枚划分贵贱的徽记',
-            content: '指西班牙圣地亚哥（Santiago）、卡拉特拉瓦（Calatrava）与阿尔坎塔拉（Alcántara）三大军事修道骑士团缝缀于斗篷与外衣胸前的十字勋章（hábito）。按卡斯蒂利亚旧制，获授勋章者须经严苛的贵族谱系与「血统纯洁性（limpieza de sangre）」审查，本人及父祖不得有犹太或摩尔血统，亦不得从事商业经营。16 世纪末至 17 世纪初，随着哈布斯堡王室财政频频破产，塞维利亚的西印度贸易巨商常借巨额捐输、购置领地与疏通证人，为子嗣谋取骑士团十字徽章以跻身免税贵族阶层。'
+            content: '指圣地亚哥、卡拉特拉瓦与阿尔坎塔拉三大军事修道骑士团缝于斗篷与外衣胸前的十字徽章（hábito）。按卡斯蒂利亚旧制，受勋者须通过贵族谱系与血统纯洁审查，本人及父祖不得经商；16 世纪末起王室财政屡次亏空，塞维利亚西印度贸易巨商常借捐输与购置地产为子嗣谋取骑士团徽章，跻身免税贵族。'
           },
         ]
       },
@@ -127,7 +127,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s3-06',
             anchor: '把细毛吹进大海里',
-            content: '西语原文为 **Echemos pelillos a la mar**，源自西班牙黄金时代孩童重归于好时的游戏仪式。据塞巴斯蒂安·德·科瓦鲁维亚斯《卡斯蒂利亚语宝典》（Tesoro de la lengua castellana o española，1611）记载，孩童争吵后言和时，会各自拔下一根头发放在掌心吹散，齐念「细毛吹进大海」，寓意过往嫌隙如断发入海、永不再提。'
+            content: '原文 Echemos pelillos a la mar。据塞巴斯蒂安·德·科瓦鲁维亚斯《卡斯蒂利亚语宝典》（Tesoro de la lengua castellana o española，1611）载，西班牙孩童争吵后言和时，常各拔一根细发置于掌心吹散，口念「细毛吹进大海」，表示前嫌尽弃。'
           },
         ]
       },
@@ -162,7 +162,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s3-07',
             anchor: '以柔和申饬，以仁慈责罚',
-            content: '指塞维利亚耶稣会圣埃尔梅内希尔多学院（Colegio de San Hermenegildo，1580 年开办，塞万提斯旅居塞维利亚期间熟稔其风貌）所奉行的人文主义教育法。针对传统文法学校奉行「学问靠流血灌输（la letra con sangre entra）」的严酷鞭笞，耶稣会于 1599 年正式颁行《耶稣会教学章程》（Ratio Studiorum），主张以温和劝诫、修辞演练、同侪荣誉竞赛（aemulatio）与公开授奖激发学童向学；段末「达成受造降生于世的终极宗旨」，则直接化用了依纳爵·罗耀拉《神操》开篇著名的「原则与基础（Principium et Fundamentum）」命题。'
+            content: '指塞维利亚耶稣会圣埃尔梅内希尔多学院（Colegio de San Hermenegildo，1580 年创办）推行的新式教学法。有别于旧式文法学堂「学问靠流血灌输」（la letra con sangre entra）的体罚惯例，耶稣会《教学章程》（Ratio Studiorum，1599）主张以温和劝诫、同侪荣誉竞赛与公开授奖激励学童；段末「达成受造降生于世的终极宗旨」化用依纳爵·罗耀拉《神操》开篇「原则与基础」命题。'
           },
         ]
       },
@@ -190,7 +190,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s3-08',
             anchor: '不止两册「安东尼奥」被拿去典当',
-            content: '指西班牙人文主义语文学家埃利奥·安东尼奥·德·内夫里哈（Elio Antonio de Nebrija）编纂的《拉丁语导论》（Introductiones latinae，1481）。1598 年腓力三世颁布王室敕令，钦定经修订的内夫里哈拉丁语法书为卡斯蒂利亚各级学堂唯一法定拉丁语课本，学童遂以作者教名直接将课本俗称为「安东尼奥（el Antonio）」。'
+            content: '指西班牙人文主义语文学家埃利奥·安东尼奥·德·内夫里哈（Elio Antonio de Nebrija）编纂的《拉丁语导论》（Introductiones latinae，1481）。1598 年腓力三世颁诏钦定经修订的内夫里哈拉丁语法书为卡斯蒂利亚各级学堂唯一法定课本，学童遂以作者教名直接将课本俗称为「安东尼奥」（el Antonio）。'
           },
         ]
       },
@@ -204,7 +204,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s3-09',
             anchor: '世人称之为「国家理性」的贵妇人',
-            content: '西语原文为 **razón de Estado**（因语法阴性故戏拟为「贵妇人」），源自意大利政治思想家乔瓦尼·博泰罗于 1589 年梓行的《国家理性论》（Della ragion di Stato）。该书于 1593 年由王室史官安东尼奥·德·埃雷拉译成西语印行，连同耶稣会士佩德罗·德·里瓦德内拉《基督教君主论》（1595），试图在马基雅维利权术论之外确立合乎天主教秩序的保邦权变之术；17 世纪初，「国家理性」一词已由枢密院政略术语流变为市井街谈中替一切武断处置充门面的口头禅。'
+            content: '原文 razón de Estado（西语名词阴性，故戏称为「贵妇人」），源自意大利乔瓦尼·博泰罗《国家理性论》（Della ragion di Stato，1589；1593 年刊行西译本），原指君主为维护邦国存续而采取的非常权宜政略，17 世纪初在西班牙口语中常被借指压倒寻常情理的公务或治家借口。'
           },
         ]
       },
@@ -260,7 +260,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s3-10',
             anchor: '只通本国俗语的半瓶醋',
-            content: '西语原文为 **romancistas**，在黄金时代与精通拉丁学术语言的大学士人（latinos 或 letrados）相对，专指仅识卡斯蒂利亚母语俗语（lengua romance）而未受正规拉丁古典教育之人（如当时将不识拉丁医典的外科医匠称为 médicos romancistas）。'
+            content: '原文 romancistas，与精通拉丁学术语言的大学士人（latinos 或 letrados）相对，专指仅识卡斯蒂利亚母语俗语（lengua romance）而未受正规拉丁古典教育之人（如当时将不识拉丁医典的外科医匠称为 médicos romancistas）。'
           },
         ]
       },
@@ -290,14 +290,7 @@ export const part2Sections: BookSection[] = [
         type: 'paragraph',
         num: '§ 31',
         original: 'BERGANZA.—Pues ¿quién lo duda? La razón está clara, pues cuando en tiempo de los romanos hablaban todos latín, como lengua materna suya, algún majadero habría entre ellos, a quien no escusaría el hablar latín dejar de ser necio.',
-        zh: '**贝尔甘萨：**那还用问吗？道理明摆着：当年古罗马时代，人人把拉丁语当作母语来说，他们当中总归也有几个蠢货，[绝不会因为嘴里说的是拉丁语，就免除了愚蠢]{#g-ecp-s3-11}。',
-        glosses: [
-          {
-            id: 'g-ecp-s3-11',
-            anchor: '绝不会因为嘴里说的是拉丁语，就免除了愚蠢',
-            content: '承袭自文艺复兴基督教人文主义对经院迂腐学风的语言批评传统。伊拉斯谟在《愚人颂》与《西塞罗主义者》（1528）中多次嘲讽盲目崇拜拉丁辞藻的学究，西班牙人文主义者胡安·德·巴尔德斯《语言对话录》（1535）与佩德罗·西蒙·阿夫里尔亦力倡母语尊严，力斥将拉丁语能力混同于心智识见的世俗偏见；塞万提斯后在《堂吉诃德》下卷第 16 章及《玻璃硕士》中亦反复化用此论。'
-          },
-        ]
+        zh: '**贝尔甘萨：**那还用问吗？道理明摆着：当年古罗马时代，人人把拉丁语当作母语来说，他们当中总归也有几个蠢货，绝不会因为嘴里说的是拉丁语，就免除了愚蠢。'
       },
       {
         id: 'ecp-s3-p32',
@@ -351,7 +344,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s3-12',
             anchor: '回敬给咱们的只会是「犬儒」的骂名',
-            content: '西语原文为 **cínicos, que quiere decir perros murmuradores**。「犬儒（cínico）」源于古希腊语 **kynikos**（字面义为「如犬的」，词根 **kyōn** 即「狗」），原指安提斯泰尼与锡诺普的第欧根尼所创学派，因其摒弃礼俗遮饰、直言痛斥世弊而得名；至文艺复兴与黄金时代（参见科瓦鲁维亚斯《卡斯蒂利亚语宝典》「cínico」条），该词在西语日常语用中已演变为「如恶犬般尖酸刻薄、专好毁谤讥刺之徒」的代称。'
+            content: '原文 cínicos 源自古希腊语 kynikos（「如犬的」，词根 kyōn 即「狗」），原指安提斯泰尼与第欧根尼所创犬儒学派；科瓦鲁维亚斯《卡斯蒂利亚语宝典》释 cínico 为「如犬般出言讥刺、不留情面之人」。'
           },
         ]
       },
@@ -387,7 +380,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s4-01',
             anchor: '章鱼身上长的可不叫尾巴',
-            content: '西语俗语常以「给章鱼添尾巴」比喻叙事枝蔓横生；但在黄金时代安达卢西亚与卡斯蒂利亚市井鱼肆口语中，章鱼的八条触腕通常不称「尾巴（colas）」，而俗称 **rabos**——该词在当时口语中兼指臀部与男性生殖器，属粗鄙忌讳字眼。'
+            content: '黄金时代安达卢西亚与卡斯蒂利亚市井口语中，章鱼的八条触腕通常不称「尾巴」（colas），而俗称 rabos；该词在当时俚语中兼指臀部与男性生殖器，属粗鄙忌讳字眼。'
           },
         ]
       },
@@ -401,7 +394,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s4-02',
             anchor: '直呼事物本名并非丑行恶德',
-            content: '典出西塞罗《论义务》（De officiis）第 1 卷第 35 节（第 127—128 段）及《致亲友书》第 9 卷第 22 封。古希腊犬儒学派与早期斯多亚派哲人主张，凡合乎自然之物皆无丑恶，故直呼身体隐私部位或秽事之本名亦非过失（拉丁语记作 placet Stoicis suo quamque rem nomine appellare）；西塞罗则立足社会礼仪（decorum）予以驳斥，强调言辞须守羞恶分寸，涉鄙俗处当以委婉语（circunloquio）周旋。'
+            content: '典出西塞罗《论义务》（De officiis，1.127—128）及《致亲友书》（9.22）：犬儒派与斯多亚派哲人主张凡合乎自然之事皆不污秽，故直呼各物本名亦非丑恶（placet Stoicis suo quamque rem nomine appellare），西塞罗则援引社会礼仪（decorum）对此说予以驳正。'
           },
         ]
       },
@@ -429,7 +422,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s4-03',
             anchor: '同在宅中为奴的一个黑人',
-            content: '16 至 17 世纪初，塞维利亚与里斯本并列为西欧蓄奴规模最大的城市。据 1565 年塞维利亚总教区人口统计，全城登记奴隶达 6327 人，约占总人口的百分之七至十，在伊比利亚半岛各城中居首，其中绝大多数为经葡萄牙与跨大西洋贸易贩运而来的西非黑人及混血奴隶。富商与贵族宅邸普遍蓄养男女家奴充任厨娘、轿夫、马夫与杂役。'
+            content: '16 至 17 世纪初，塞维利亚与里斯本并列为西欧蓄奴最多的城市。据 1565 年塞维利亚总教区统计，全城登记奴隶达 6327 人（约占总人口百分之七至十），多系经葡萄牙商船自西非贩运而来的黑人及混血奴隶，普遍在富商与贵族宅邸充任厨娘、轿夫与杂役。'
           },
         ]
       },
@@ -457,7 +450,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s4-04',
             anchor: '两个希腊语词「菲洛斯」与「索菲娅」',
-            content: '古希腊语 **philosophia** 由 **philos**（喜爱、友爱）与 **sophia**（智慧、真知）复合而成，古传由毕达哥拉斯首创（见西塞罗《图斯库卢姆谈话录》第 5 卷第 3 节及第欧根尼·拉尔修《名哲言行录》序卷）。自塞维利亚的圣伊西多尔《词源》至黄金时代佩德罗·梅希亚《博闻杂俎》（Silva de varia lección，1540）及各类文法学堂蒙学读本，开篇无不照例背诵这一词源拆解，早已沦为当时街知巷闻的书袋常谈。'
+            content: '古希腊语 philosophia 由 philos（友爱、喜爱）与 sophia（智慧、真知）复合而成，古传由毕达哥拉斯首创（见西塞罗《图斯库卢姆谈话录》5.3 及圣伊西多尔《词源》8.6）。'
           },
         ]
       },
@@ -485,7 +478,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s4-05',
             anchor: '活像葡萄牙人哄骗几内亚黑人',
-            content: '原文「假金箔」作 **oropel**（源自拉丁语 auripellis，指锤薄擦亮以冒充真金的廉价黄铜箔片），穷酸士人常将其衬于开缝灯笼短裤（gregüescos）内充阔。自 15 世纪中叶起，葡萄牙商船垄断西非几内亚湾沿岸贸易，惯用黄铜手镯、假金箔片、铜铃与玻璃珠等廉价饰物向当地换取砂金、象牙与奴隶，西语遂以此俗喻拿虚有其表的贱物欺世盗名。'
+            content: '原文「假金箔」作 oropel（源自拉丁语 auripellis，指锤薄擦亮以冒充真金的黄铜箔片），贫寒士人常将其衬于开缝灯笼短裤（gregüescos）内充阔。自 15 世纪中叶起，葡萄牙商船垄断西非几内亚沿岸贸易，惯用黄铜手镯、铜箔、铃铛与玻璃珠等廉价饰物换取当地砂金、象牙与奴隶。'
           },
         ]
       },
@@ -506,7 +499,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s4-06',
             anchor: '名叫科隆达斯的提尔人',
-            content: '科隆达斯（Corondas）即古希腊西西里卡塔纳城立法者卡隆达斯（Charondas，公元前 6 世纪），亦曾为南意大利大希腊殖民城邦图里伊（Thurii，西语作 Turios）制定法典。据狄奥多罗斯《历史丛书》第 12 卷第 19 节与瓦莱里乌斯·马克西姆斯《言行录》第 6 卷第 5 章外邦篇第 4 则记载，他从乡间归来时忘卸防身佩剑便步入公民大会，遭人指责违背自定禁令后，遂拔剑自刎以护法威。原文称其为「提尔人（tirio）」，系黄金时代通俗类书在转抄中将「图里伊人（turio）」讹作腓尼基名城「提尔人」所致。'
+            content: '科隆达斯（Corondas）即古希腊西西里卡塔纳立法者卡隆达斯（Charondas，前 6 世纪），亦曾为南意大利殖民城邦图里伊（Thurii，西语作 Turios）制定法典，其忘卸佩剑步入公民大会而自刎护法的轶事载于狄奥多罗斯《历史丛书》（12.19）与瓦莱里乌斯·马克西姆斯《言行录》（6.5.ext.4）。原文称「提尔人」（tirio），系文艺复兴通俗类书转抄时将「图里伊人」（turio）讹作腓尼基名城「提尔人」所致。'
           },
         ]
       },
@@ -562,7 +555,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s4-07',
             anchor: '他舌上有一头公牛',
-            content: '拉丁原文为 **Habet bovem in lingua**，正文中先生所称的「格言（adagio）」即指鹿特丹的伊拉斯谟编纂的人文主义名著《格言集》（Adagia，第 1 卷第 7 篇第 18 条 **Bos in lingua**）。16 世纪下半叶，经教会审查删订的《格言集》选本在西班牙耶稣会文法学堂中广泛用作拉丁修辞与古典成语教材。'
+            content: '拉丁原文 Habet bovem in lingua。正文中先生所称的「格言」（adagio）即指伊拉斯谟编纂的《格言集》（Adagia，1.7.18 Bos in lingua）；16 世纪下半叶，经教会审查删订的《格言集》选本在西班牙耶稣会文法学堂中广泛用作拉丁修辞教材。'
           },
         ]
       },
@@ -583,7 +576,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s4-08',
             anchor: '铸着公牛图样的硬币',
-            content: '古希腊悲剧家埃斯库罗斯《阿伽门农》第 36 行已有「舌上压着一头大公牛」的成句。古罗马时代的希腊语文学家尤利乌斯·波鲁克斯《词汇集》（Onomasticon）第 9 卷第 60—61 节与普鲁塔克《忒修斯传》第 25 节考证称，古雅典早期铸造的双德拉克马银币钤有公牛图案，世人遂以「舌上卧牛」讥刺因收受重金贿赂而缄口不言之人。'
+            content: '埃斯库罗斯《阿伽门农》第 36 行已有「舌上压着一头大公牛」之语；普鲁塔克《忒修斯传》第 25 节与尤利乌斯·波鲁克斯《词汇集》（Onomasticon，9.60—61）考证称，古雅典早期铸造的双德拉克马银币正面钤有公牛图案。'
           },
         ]
       },
@@ -625,7 +618,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s4-09',
             anchor: '比吞下毒刺面团还要凶险',
-            content: '原文「毒刺面团」作 **zarazas**，据科瓦鲁维亚斯《卡斯蒂利亚语宝典》（1611）释义，指将碎玻璃碴、缝衣针或毒药揉入面团制成的灭犬毒饵；而「猪油煎海绵（esponja frita con manteca）」则是自古典晚期农书流传至近代早期民间的隐蔽杀犬灭鼠偏方：天然海绵经热猪油煎炸后缩成芳香小团，动物整块吞食后，海绵吸取胃液急剧膨胀阻塞幽门与肠道，致其腹胀毙命。'
+            content: '原文「毒刺面团」作 zarazas，据科瓦鲁维亚斯《卡斯蒂利亚语宝典》释义，指将碎玻璃碴、断针或毒药揉入面团制成的灭犬毒饵；以热猪油煎炸天然海绵使之缩成香团诱杀犬鼠，则是自古典晚期农书（如《农事丛书》Geoponica）流传至近代民间的毒饵偏方。'
           },
         ]
       },
@@ -646,7 +639,7 @@ export const part2Sections: BookSection[] = [
           {
             id: 'g-ecp-s4-10',
             anchor: '通体镶满摩尔式黄铜饰钉的项圈',
-            content: '西语原文为 **collar tachonado todo de latón morisco**。与荒野牧羊犬防狼用的钢刺铁领圈（carlancas）不同，在宽厚牛皮上密钉摩尔工匠雕花黄铜泡钉的项圈，是当时城市治安武人、捕快与斗牛士为随行护卫猛犬（perro de ayuda，用于夜间巡街扑咬拒捕嫌犯）佩饰的身份与威势标志。'
+            content: '原文 collar tachonado todo de latón morisco。有别于牧羊犬防狼用的钢刺铁领圈（carlancas），城市治安捕快与武人常为随行扑咬嫌犯的护卫猛犬（perro de ayuda）配戴密钉摩尔式雕花黄铜泡钉的宽厚牛皮项圈。'
           },
         ]
       },

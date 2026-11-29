@@ -395,6 +395,34 @@ const BOOK_COVER_PALETTES: Record<string, DualCoverPalette> = {
       coverShapeSecondary: '#396B61',
       coverShapeTertiary: '#EDAF3E'
     }
+  },
+  'value-price-and-profit': {
+    light: {
+      coverBg: '#F8DFDA',
+      coverShapePrimary: '#7A2420',
+      coverShapeSecondary: '#BA6D63',
+      coverShapeTertiary: '#D69A28'
+    },
+    dark: {
+      coverBg: '#331716',
+      coverShapePrimary: '#F59E96',
+      coverShapeSecondary: '#8E433B',
+      coverShapeTertiary: '#F0B648'
+    }
+  },
+  'grundrisse-auswahl': {
+    light: {
+      coverBg: '#DEE6F2',
+      coverShapePrimary: '#243B55',
+      coverShapeSecondary: '#6C87A6',
+      coverShapeTertiary: '#D95D39'
+    },
+    dark: {
+      coverBg: '#162230',
+      coverShapePrimary: '#9AB8DB',
+      coverShapeSecondary: '#3A5675',
+      coverShapeTertiary: '#F27D5C'
+    }
   }
 };
 

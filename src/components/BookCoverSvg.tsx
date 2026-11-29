@@ -612,6 +612,66 @@ function renderCoverBySlug(slug: string, { bg, c1, c2, c3 }: CoverColors) {
         </svg>
       );
 
+    // 24. 工资、价格和利润：同一工作日内必要劳动与剩余价值的分割张力及价值支点
+    case 'value-price-and-profit':
+      return (
+        <svg viewBox="0 0 200 280" className="w-full h-full block">
+          <rect x="0" y="0" width="200" height="280" fill={bg} />
+          <rect
+            x="24"
+            y="148"
+            width="62"
+            height="64"
+            rx="22"
+            fill={c2}
+            className="transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:-translate-x-1.5"
+          />
+          <rect
+            x="94"
+            y="68"
+            width="82"
+            height="144"
+            rx="28"
+            fill={c1}
+            className="transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:translate-x-1.5"
+          />
+          <circle
+            cx="90"
+            cy="226"
+            r="18"
+            fill={c3}
+            className="origin-[90px_226px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:scale-115"
+          />
+        </svg>
+      );
+
+    // 25. 1857—1858年经济学手稿（选篇）：庞大的固定资本自动机轮、总体多边形与活劳动星火
+    case 'grundrisse-auswahl':
+      return (
+        <svg viewBox="0 0 200 280" className="w-full h-full block">
+          <rect x="0" y="0" width="200" height="280" fill={bg} />
+          <path
+            d={createRoundedPolygonPath(136, 196, 48, 6, 0.24, 15)}
+            fill={c2}
+            opacity="0.78"
+            className="origin-[136px_196px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:-rotate-12"
+          />
+          <path
+            d={createScallopPath(88, 118, 72, 56, 10, 0)}
+            fill={c1}
+            className="origin-[88px_118px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:rotate-12"
+          />
+          <circle cx="88" cy="118" r="24" fill={bg} />
+          <circle
+            cx="62"
+            cy="214"
+            r="17"
+            fill={c3}
+            className="origin-[62px_214px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:scale-120"
+          />
+        </svg>
+      );
+
     default:
       return (
         <svg viewBox="0 0 200 280" className="w-full h-full block">

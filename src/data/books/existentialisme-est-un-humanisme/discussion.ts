@@ -18,7 +18,7 @@ export const discussionSections: BookSection[] = [
             id: 'g-eeh-s7-01',
             anchor: '《行动》周报',
             content:
-              '《行动》（Action）是法国解放初期与法国共产党立场呼应的左翼抵抗运动政治文化周报，1944 年 9 月创刊于巴黎。针对法共报刊对存在主义发起的集中批评，萨特曾在该报 1944 年 12 月 29 日第 17 期发表《关于存在主义的一点澄清》（« À propos de l’existentialisme : Mise au point »），首次在公共报刊上以简明篇幅公开回应马克思主义者的指责。'
+              '《行动》（Action）系 1944 年 9 月创刊于巴黎、与法共立场呼应的左翼抵抗运动周报。萨特曾在该报 1944 年 12 月 29 日第 17 期发表《关于存在主义的一点澄清》（« À propos de l’existentialisme : Mise au point »），首次在公共报刊回应马克思主义者的批评。'
           }
         ]
       },
@@ -69,15 +69,7 @@ export const discussionSections: BookSection[] = [
         type: 'paragraph',
         num: '§ 08',
         fr: "M. SARTRE : Vous semblez concevoir le rôle de la philosophie dans la cité d'une manière qui se trouve dépassée par les événements. Naguère les philosophes étaient attaqués seulement par les autres philosophes. Le vulgaire n'y comprenait rien, et ne s'en souciait pas. Maintenant on fait descendre la philosophie sur la place publique. Marx lui-même n'a pas cessé de vulgariser sa pensée ; le Manifeste est la vulgarisation d'une pensée.",
-        zh: '**萨特先生：**您对哲学在城邦中所扮演角色的理解，似乎已经被时代事变所超越了。往昔，哲学家只受到其他哲学家的攻击；普通大众对此一窍不通，也毫不关心。如今，人们却把哲学拉到了公共广场上。马克思本人就从未停止过将自己的思想通俗化；[《共产党宣言》]{#g-eeh-s7-02}就是一种思想的通俗化。',
-        glosses: [
-          {
-            id: 'g-eeh-s7-02',
-            anchor: '《共产党宣言》',
-            content:
-              '卡尔·马克思与弗里德里希·恩格斯受共产主义者同盟委托起草、于 1848 年 2 月在伦敦印行的纲领性文献《共产党宣言》（Manifest der Kommunistischen Partei），与马克思同期及此后撰写的政治经济学专门论著并行，承担面向工人运动与公众阐发理论纲领的职能。'
-          }
-        ]
+        zh: '**萨特先生：**您对哲学在城邦中所扮演角色的理解，似乎已经被时代事变所超越了。往昔，哲学家只受到其他哲学家的攻击；普通大众对此一窍不通，也毫不关心。如今，人们却把哲学拉到了公共广场上。马克思本人就从未停止过将自己的思想通俗化；《共产党宣言》就是一种思想的通俗化。'
       },
       {
         id: 'eeh-s7-p09',
@@ -140,13 +132,13 @@ export const discussionSections: BookSection[] = [
             id: 'g-eeh-s8-01',
             anchor: '纳维尔先生',
             content:
-              '皮埃尔·纳维尔（Pierre Naville，1904—1993），法国马克思主义理论家、社会学家与心理学家。早年曾与安德烈·布勒东共同主编《超现实主义革命》（La Révolution surréaliste），1926 年脱离超现实主义转向马克思主义，长期担任法国托洛茨基主义左翼反对派领导人，后致力于唯物主义行为心理学与劳动社会学研究，著有借鉴巴甫洛夫条件反射学说与华生行为主义的《作为行为科学的心理学》（La Psychologie, science du comportement，1942）。1946 年后，他相继出版《自由的条件》（Les Conditions de la liberté）与《心理学、马克思主义与唯物主义》（Psychologie, marxisme, matérialisme），系统批评萨特的存在主义。'
+              '皮埃尔·纳维尔（Pierre Naville，1904—1993），法国马克思主义理论家与社会学家。早年与布勒东共同主编《超现实主义革命》，1926 年转向马克思主义，长期担任法国托洛茨基主义左翼反对派领导人，后从事唯物主义行为心理学与劳动社会学研究，著有《作为行为科学的心理学》（1942），主张从客观自然科学与社会关系规定人的行为。'
           },
           {
             id: 'g-eeh-s8-02',
             anchor: '激进社会主义',
             content:
-              '法语 **radical-socialisme**，即前文注述的「共和、激进与激进社会党」（激进派）政治传统，主要政治代表包括爱德华·埃里奥与爱德华·达拉第。尽管党名冠有「社会主义」，该党实则代表城乡小资产阶级利益，反对阶级斗争与生产资料公有化；1940 年第三共和国溃败后，该词在战后法国马克思主义论争中常被用作妥协折中与小资产阶级人道主义自由派的贬称。'
+              '法语 **radical-socialisme**，即前文注述的第三共和国「激进派」传统（政治代表如爱德华·埃里奥、爱德华·达拉第），虽冠名「社会主义」，实则维护小私有制并反对阶级斗争；1940 年第三共和国溃败后，常被法国马克思主义者用作小资产阶级折中自由派的贬称。'
           }
         ]
       },
@@ -203,19 +195,19 @@ export const discussionSections: BookSection[] = [
             id: 'g-eeh-s8-03',
             anchor: '前无差别状态',
             content:
-              '化用笛卡尔在《第一哲学沉思集》第四沉思中讨论的「无差别自由」（**liberté d’indifférence**）。笛卡尔将理智因缺乏清楚分明的认识而无法断定真伪、致使意志在正反两端悬而未决的无差别状态视为「最低等级的自由」；纳维尔在此加上前缀「前—」（**préindifférence**），与前文的「前介入」「前选择」相呼应。'
+              '化用笛卡尔《第一哲学沉思集》第四沉思所论「无差别自由」（**liberté d’indifférence**）：指理智因缺乏清楚分明的认识而无法断定真伪、致使意志在正反两端悬而未决的状态，被笛卡尔视为「最低等级的自由」；纳维尔在此冠以前缀 **pré-**（**préindifférence**）。'
           },
           {
             id: 'g-eeh-s8-04',
             anchor: '器具性',
             content:
-              '法语 **ustensilité**，系亨利·科尔班 1938 年法译海德格尔《存在与时间》选篇时，为第一篇第三章（第 15 至 18 节）日常用具（Zeug）及其「上手状态」（Zuhandenheit）所创制的译词。萨特在《存在与虚无》中沿用这一概念，将事物在人类筹划中彼此指引而构成的实用关联总体称为「器具复合体」（complexes d’ustensiles）。'
+              '法语 **ustensilité**，科尔班对译海德格尔《存在与时间》第 15 至 18 节日常用具（Zeug）之「上手状态」（Zuhandenheit）的译词；萨特在《存在与虚无》中沿用此词指事物在人类筹划中彼此指引构成的「器具复合体」（complexes d’ustensiles）。'
           },
           {
             id: 'g-eeh-s8-05',
             anchor: '自在',
             content:
-              '法语 **en soi**。萨特在《存在与虚无》导言〈对存在的探索〉中借用黑格尔哲学术语对偶，划分出两类基本存在领域：**自在存在**（être-en-soi）指非意识的事物存在，它不是被动的，也不是主动的，既非受造亦无根据，充实、不透明且纯粹等同于自身（「存在是其所是」）；**自为存在**（être-pour-soi）则指人的意识，它通过向世界引入否定与「虚无」（néant）而不断超出既定状态（即「存在不是其所是，而是其所不是」）。'
+              '法语 **en soi**。《存在与虚无》导言借黑格尔术语区分两类存在：**自在存在**（être-en-soi）指充实、不透明且纯粹等同于自身的非意识事物；**自为存在**（être-pour-soi）则指通过引入否定与「虚无」（néant）不断超出既定状态的人的意识。'
           }
         ]
       },
@@ -245,7 +237,7 @@ export const discussionSections: BookSection[] = [
             id: 'g-eeh-s8-07',
             anchor: '意识的种种意向性',
             content:
-              '法语 **intentionalités de conscience**。意向性（Intentionalität）系胡塞尔承接布伦塔诺而确立的现象学基本命题，指一切意识皆是「关于某物的意识」、本质上指向超越意识自身的外部对象（萨特曾于 1939 年发表短论《胡塞尔现象学的一个基本观念：意向性》推介此说）。1945 年法国解放初期，围绕《现代》（Les Temps modernes，1945 年 10 月创刊）等左翼思想刊物，不少受现象学熏陶的青年知识分子尝试以意识意向性分析重新阐释阶级意识与小资产阶级知识分子的革命角色，引起正统马克思主义者的批评。'
+              '法语 **intentionalités de conscience**。意向性（Intentionalität）系胡塞尔承接布伦塔诺确立的现象学命题，指一切意识皆是「关于某物的意识」。1945 年法国解放初期，部分受现象学影响的左翼青年尝试以意向性分析重释阶级意识与小资产阶级知识分子的革命角色。'
           },
           {
             id: 'g-eeh-s8-08',
@@ -301,7 +293,7 @@ export const discussionSections: BookSection[] = [
             id: 'g-eeh-s9-01',
             anchor: '斯巴达克斯',
             content:
-              '色雷斯角斗士斯巴达克斯（Spartacus，约前 111—前 71），公元前 73 至前 71 年领导古罗马共和国最大规模的奴隶起义（第三次奴隶战争）。卡尔·马克思在 1861 年 2 月 27 日致弗里德里希·恩格斯的信中称其为「整个古代史中最辉煌的人物」与「古代无产阶级的真正代表」；第一次世界大战期间，罗莎·卢森堡与卡尔·李卜克内西亦以「斯巴达克斯团」（Spartakusbund）命名德国左翼革命组织。'
+              '色雷斯角斗士斯巴达克斯（Spartacus，约前 111—前 71），公元前 73 至前 71 年古罗马第三次奴隶战争领袖。马克思在 1861 年 2 月 27 日致恩格斯信中称其为「整个古代史中最辉煌的人物」与「古代无产阶级的真正代表」；一战期间卢森堡与李卜克内西亦以「斯巴达克斯团」命名德国左翼革命组织。'
           }
         ]
       },
@@ -406,7 +398,7 @@ export const discussionSections: BookSection[] = [
             id: 'g-eeh-s9-03',
             anchor: '今日俱乐部',
             content:
-              '「今日俱乐部」（**Club Maintenant**）由雅克·卡尔米（Jacques Calmy）与马克·贝格贝德（Marc Beigbeder）于 1945 年巴黎解放后创立，旨在推动战后文学与思想论辩。1945 年 10 月 29 日星期一晚，萨特应邀在巴黎第八区让-古戎街 8 号中央工艺制造学院校友会礼堂（Salle des Centraux）发表题为《存在主义是一种人道主义》的公开演说；当晚涌入的听众远超礼堂容量，桌椅挤毁，多人因拥挤闷热晕厥，无法按原计划进行现场提问讨论。萨特遂另行安排了一场小范围内部重述与辩难，由速记员记录整理成篇，于 1946 年初交巴黎纳热尔出版社收入「思想丛书」（Collection Pensées）首次印行。'
+              '「今日俱乐部」（**Club Maintenant**）由雅克·卡尔米与马克·贝格贝德于 1945 年巴黎解放后创立。1945 年 10 月 29 日晚，萨特应邀在巴黎让-古戎街 8 号中央工艺制造学院校友会礼堂（Salle des Centraux）发表本篇演说；因听众爆满拥挤，无法现场提问，萨特遂另行安排小范围内部辩难，由速记员整理后于 1946 年初交纳热尔出版社首次印行。'
           }
         ]
       },

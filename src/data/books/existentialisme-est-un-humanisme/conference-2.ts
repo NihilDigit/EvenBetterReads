@@ -19,49 +19,49 @@ export const conference2Sections: BookSection[] = [
             id: 'g-eeh-s3-01',
             anchor: '被抛境况',
             content:
-              '法语 **délaissement**（原义为遗弃、孤立无援），系亨利·科尔班在 1938 年海德格尔选集法译本中用以对译《存在与时间》第 29 节生存论范畴 **Geworfenheit**（被抛状态）的译词。在海德格尔原本的存在论分析中，**Geworfenheit** 并非神学命题，而是指此在（Dasein）未经自身意欲便已被交付于世的事实性处境。'
+              '法语 **délaissement**（本义「遗弃、孤立无援」），亨利·科尔班 1938 年法译海德格尔选集时用以对译《存在与时间》第 29 节生存论范畴 **Geworfenheit**（被抛状态）的译词；在海德格尔原著中并无神学意涵，仅指此在未经自身意欲便已被交付于世的事实性处境。'
           },
           {
             id: 'g-eeh-s3-02',
             anchor: '世俗道德',
             content:
-              '法语 **morale laïque**。1881 至 1882 年间，法兰西第三共和国国民教育部长儒勒·费里（Jules Ferry，1832—1893）主持颁布《费里法案》，确立公立初等教育的免费、义务与世俗化原则，以「道德与公民教育」（instruction morale et civique）取代天主教教理问答课。在初等教育司司长斐迪南·比松（Ferdinand Buisson，1841—1932）及一批新康德主义大学教授编订的课程体系中，这套公民伦理剥离了教会启示与人格神信仰，转而将诚实、守法、家庭责任等传统道德规范直接建立在先验理性与普遍良知之上。'
+              '法语 **morale laïque**。1881 至 1882 年法兰西第三共和国教育部长儒勒·费里（Jules Ferry）颁布《费里法案》，确立公立初等教育的免费、义务与世俗化原则，以「道德与公民教育」取代天主教教理课；斐迪南·比松（Ferdinand Buisson）与一批新康德主义大学教授在课程体系中剥离人格神启示，将传统道德义务直接建立在先验理性与良知之上。'
           },
           {
             id: 'g-eeh-s3-03',
             anchor: '激进派',
             content:
-              '法语 **le radicalisme**，指法兰西第三共和国长期居于执政中枢的中左翼共和派潮流，1901 年正式结成「共和、激进与激进社会党」（Parti républicain, radical et radical-socialiste）。该派奉行反教权主义、政教分离（1905 年法案）、小私有产权保障与渐进理性进步观，其学理与舆论代表包括哲学家阿兰（Alain，本名 Émile Chartier，1868—1951，著有 1925 年《激进主义教义要旨》）以及索邦大学新康德主义哲学家莱昂·布伦瑞克（Léon Brunschvicg，1869—1944）。'
+              '法语 **le radicalisme**，法兰西第三共和国长期执政的中左翼共和派主流，1901 年结成「共和、激进与激进社会党」，奉行反教权主义、政教分离（1905 年法案）、小私有产权保护与渐进理性进步观，学理代表有哲学家阿兰（Alain，著有《激进主义教义要旨》）与索邦大学新康德主义哲学家布伦瑞克（Léon Brunschvicg）。'
           },
           {
             id: 'g-eeh-s3-04',
             anchor: '陀思妥耶夫斯基',
             content:
-              '费奥多尔·陀思妥耶夫斯基（Фёдор Михайлович Достоевский，1821—1881）在长篇小说《卡拉马佐夫兄弟》（1880）中围绕伊凡·卡拉马佐夫展开的核心命题。小说原文并未出现「倘若上帝不存在，一切都将是允许的」（Si Dieu n’existait pas, tout serait permis）这一整句定型格言，而是由米乌索夫、拉基京、德米特里与斯乜尔加科夫在不同章节中多次转述伊凡关于「倘若没有灵魂不朽与上帝，便没有美德，一切便都是允许的」的论断；经安德烈·纪德与安德烈·马尔罗等法国作家的引述与凝练，这一浓缩句式成为二十世纪上半叶法国思想界的通称公式。'
+              '语涉陀思妥耶夫斯基（1821—1881）《卡拉马佐夫兄弟》（1880）中伊凡·卡拉马佐夫的思想母题。原著并无「倘若上帝不存在，一切都将是允许的」这一整句定型格言，而是由米乌索夫、拉基京、德米特里与斯乜尔加科夫分处转述伊凡「倘若没有灵魂不朽与上帝，便没有美德，一切皆被允许」的论断；经纪德、马尔罗等人引述凝练，成为二十世纪法国思想界的通行公式。'
           },
           {
             id: 'g-eeh-s3-05',
             anchor: '光明的价值领域',
             content:
-              '1946 年纳热尔出版社根据速记稿排印的初版本作 **le domaine lumineux des valeurs**（光明的价值领域）。1996 年伽利玛出版社 Folio Essais 校订本中，萨特养女兼著作权继承人阿莱特·埃尔卡伊姆-萨特（Arlette Elkaïm-Sartre）将其校改为 **le domaine numineux des valeurs**（神圣威严的价值领域），认为速记员当年将宗教学术语 **numineux**（源自德国宗教学家鲁道夫·奥托 1917 年《论神圣》中的范畴 **das Numinose**，指令人敬畏战栗的超验神圣界域）误听作了近音词 **lumineux**。'
+              '1946 年纳热尔初版作 **le domaine lumineux des valeurs**（光明的价值领域）；1996 年 Folio Essais 校订本（阿莱特·埃尔卡伊姆-萨特编）校改为 **numineux**（神圣威严的，源出鲁道夫·奥托《论神圣》范畴 **das Numinose**），认为系当年速记员误听近音词所致。此处依 1946 年底本直译。'
           },
           {
             id: 'g-eeh-s3-06',
             anchor: '庞热',
             content:
-              '弗朗西斯·庞热（Francis Ponge，1899—1988），法国现代诗人，以散文诗集《站在事物一边》（Le Parti pris des choses，1942）著称。引句「人是人的未来」（L’homme est l’avenir de l’homme）出自庞热写于 1943 至 1944 年间的断章《关于人的初步札记》（Notes premières de l’homme，后收入 1948 年文集《散文诗前篇》Proêmes）。萨特曾于 1944 年发表长篇评论《人与物》（L’Homme et les choses，后收入《境况种种》第一卷），专门探讨庞热的诗学。'
+              '弗朗西斯·庞热（Francis Ponge，1899—1988），法国现代诗人，代表作《站在事物一边》（1942）。引句「人是人的未来」（L’homme est l’avenir de l’homme）出自其 1943—1944 年断章《关于人的初步札记》（后收入 1948 年《散文诗前篇》Proêmes）。'
           },
           {
             id: 'g-eeh-s3-07',
             anchor: '自由法国武装力量',
             content:
-              '法语 **Forces Françaises Libres**（简称 FFL），1940 年 6 月法德停战协定签署后，由夏尔·戴高乐将军（Charles de Gaulle）在伦敦发表《六一八呼吁》所组建的海外抵抗武装。1940 至 1942 年间（尤以 1942 年 11 月德军进占法国南部「自由区」之后为甚），从法国本土秘密出境投奔伦敦自由法国或北非阿尔及尔的志愿者，大多须徒步翻越比利牛斯山脉进入佛朗哥政权统治下的西班牙，途中常遭西班牙军警截获并关押于埃布罗河畔米兰达（Miranda de Ebro）等外国人拘留营。'
+              '法语 **Forces Françaises Libres**（FFL），1940 年 6 月停战后戴高乐在伦敦组建的海外抵抗武装。德国占领期间，从法国本土秘密出境投奔伦敦或北非阿尔及尔的志愿者多须徒步翻越比利牛斯山取道西班牙，常遭佛朗哥政权军警截获，长期羁押于埃布罗河畔米兰达（Miranda de Ebro）等外国人拘留营。'
           },
           {
             id: 'g-eeh-s3-08',
             anchor: '绝不可把他人当作手段，而应当当作目的',
             content:
-              '化用自康德《道德形而上学奠基》（Grundlegung zur Metaphysik der Sitten，1785）第二章定言命令的「目的自身公式」（Menschheitszweckformel）：「你要如此行动，无论是你人格中的人性，还是其他任何一个人格中的人性，你在任何时候都同时当作目的，绝不仅仅当作手段来使用。」萨特在口述讲演中略去了康德原文里的限定副词「仅仅」（bloß）。'
+              '化用康德《道德形而上学奠基》（1785）第二章定言命令「目的自身公式」：「你要如此行动，无论是你人格中的人性，还是其他任何一个人格中的人性，你在任何时候都同时当作目的，绝不仅仅当作手段来使用。」萨特口述时略去了限定副词「仅仅」（bloß）。'
           }
         ]
       },
@@ -83,19 +83,19 @@ export const conference2Sections: BookSection[] = [
             id: 'g-eeh-s3-09',
             anchor: '纪德',
             content:
-              '安德烈·纪德（André Gide，1869—1951），法国作家，1947 年诺贝尔文学奖得主。他在长篇小说《伪币制造者》（Les Faux-Monnayeurs，1925）与长年编纂的《日记》（Journal）中反复探讨「真诚」（sincérité）的心理悖论，指出人在省察自身情感时往往不自觉地依照社会成规或文学范本扮演角色，致使虚饰演出的情感与真实体验的情感在主观内省中难以区分。'
+              '安德烈·纪德（André Gide，1869—1951），法国作家。他在《伪币制造者》（1925）与《日记》中屡次剖析「真诚」（sincérité）的心理悖论：人在省察自身情感时常不自觉地依循社会成规或文学范本扮演角色，致使扮演的情感与实存的情感在内省中难以分辨。'
           },
           {
             id: 'g-eeh-s3-10',
             anchor: '耶稣会',
             content:
-              '天主教修会（拉丁文 **Societas Jesu**，法文 **Compagnie de Jésus**），1534 年由依纳爵·罗耀拉（Ignatius of Loyola，1491—1556）等人在巴黎发起，1540 年获教宗保禄三世批准成立。该会以漫长严苛的人文与神哲学培育制度著称，其初学灵修核心典籍依纳爵《神操》（Exercitia spiritualia）设有系统的「辨别神类规则」（Règles pour le discernement des esprits），指导修道者从世俗遭际与内心起伏中省察天主圣意的召唤征兆。1940 年 8 月至 1941 年 3 月，萨特作为法军气象兵战俘被关押于德国特里尔第十二 D 战俘营（Stalag XII D）期间，曾与营中多位天主教神父及耶稣会士密切交往。'
+              '天主教修会（**Compagnie de Jésus**），1534 年由依纳爵·罗耀拉在巴黎发起创立，其灵修典籍《神操》（Exercitia spiritualia）设有「辨别神类规则」，指导修道者从世俗遭际与内心起伏中省察神意征兆。1940 年 8 月至 1941 年 3 月，萨特被关押于德国特里尔第十二 D 战俘营（Stalag XII D）期间，曾与营中天主教神父及耶稣会士密切交往。'
           },
           {
             id: 'g-eeh-s3-11',
             anchor: '绝望',
             content:
-              '法语 **désespoir** 由否定前缀 **dés-** 与名词 **espoir**（希望、期盼、指望）复合而成，构词字面义即「去除期盼、不再指望」，不同于日常语境中沮丧颓唐的情绪涵义。'
+              '法语 **désespoir** 由否定前缀 **dés-** 与 **espoir**（希望、指望）复合而成，构词字面义即「去除期盼、不再指望」。'
           }
         ]
       }
@@ -134,19 +134,13 @@ export const conference2Sections: BookSection[] = [
         type: 'paragraph',
         num: '§ 02',
         fr: "Le quiétisme c'est l'attitude des gens qui disent : les autres peuvent faire ce que je ne peux pas faire. La doctrine que je vous présente est justement à l'opposé du quiétisme, puisqu'elle déclare : il n'y a de réalité que dans l'action ; elle va plus loin d'ailleurs, puisqu'elle ajoute : l'homme n'est rien d'autre que son projet, il n'existe que dans la mesure où il se réalise, il n'est donc rien d'autre que l'ensemble de ses actes, rien d'autre que sa vie. D'après ceci, nous pouvons comprendre pourquoi notre doctrine fait horreur à un certain nombre de gens. Car souvent ils n'ont qu'une seule manière de supporter leur misère, c'est de penser : « Les circonstances ont été contre moi, je valais beaucoup mieux que ce que j'ai été ; bien sûr, je n'ai pas eu de grand amour, ou de grande amitié, mais c'est parce que je n'ai pas rencontré un homme ou une femme qui en fussent dignes, je n'ai pas écrit de très bons livres, c'est parce que je n'ai pas eu de loisirs pour le faire ; je n'ai pas eu d'enfants à qui me dévouer, c'est parce que je n'ai pas trouvé l'homme avec lequel j'aurais pu faire ma vie. Sont restées donc, chez moi, inemployées, et entièrement viables une foule de dispositions, d'inclinations, de possibilités qui me donnent une valeur que la simple série de mes actes ne permet pas d'inférer. » Or, en réalité pour l'existentialiste, il n'y a pas d'amour autre que celui qui se construit, il n'y a pas de possibilité d'amour autre que celle qui se manifeste dans un amour ; il n'y a pas de génie autre que celui qui s'exprime dans des œuvres d'art : le génie de Proust c'est la totalité des œuvres de Proust ; le génie de Racine c'est la série de ses tragédies, en dehors de cela il n'y a rien ; pourquoi attribuer à Racine la possibilité d'écrire une nouvelle tragédie, puisque précisément il ne l'a pas écrite ? Un homme s'engage dans sa vie, dessine sa figure, et en dehors de cette figure il n'y a rien. Évidemment, cette pensée peut paraître dure à quelqu'un qui n'a pas réussi sa vie. Mais d'autre part, elle dispose les gens à comprendre que seule compte la réalité, que les rêves, les attentes, les espoirs permettent seulement de définir un homme comme rêve déçu, comme espoirs avortés, comme attentes inutiles ; c'est-à-dire que ça les définit en négatif et non en positif ; cependant quand on dit « tu n'es rien d'autre que ta vie », cela n'implique pas que l'artiste sera jugé uniquement d'après ses œuvres d'art ; mille autres choses contribuent également à le définir. Ce que nous voulons dire, c'est qu'un homme n'est rien d'autre qu'une série d'entreprises, qu'il est la somme, l'organisation, l'ensemble des relations qui constituent ces entreprises.",
-        zh: '寂静主义，就是那些嘴上说着「别人能做到我做不到的事」的人所持的态度。我向诸位阐明的这一学说恰恰与寂静主义针锋相对，因为它宣称：**唯有在行动中才有现实**；不仅如此，它还更进一步补充道：人无非就是他的筹划，他唯有在实现自己的限度内才存在，因此，他无非就是他全部行动的总和，无非就是他的生活。由此我们便能理解，为什么我们的学说会让一部分人感到恐惧。因为他们往往只有一种办法来忍受自己的凄惨处境，那就是在心里想：「时运一直同我作对，我本来的价值远胜过我实际活成的样子；诚然，我未曾拥有过伟大的爱情或伟大的友谊，但那是因为我没有遇见配得上这份感情的男人或女人；我没有写出过非常出色的书，那是因为我没有闲暇去写；我没有可以倾心奉献的儿女，那是因为我没有找到那个能与我共度一生的人。因此，在我身上还留存着许许多多未曾动用却完全鲜活可行的禀赋、志趣与可能性，它们赋予了我一种单凭我那一连串外在行动根本推算不出来的价值。」然而在存在主义者看来，实际上除了被建构出来的爱情之外，再无别的爱情；除了在一段爱情中显现出来的爱的可能性之外，再无别的爱的可能性；除了在艺术作品中表达出来的天才之外，再无别的天才：[普鲁斯特]{#g-eeh-s4-03}的天才就是普鲁斯特全部作品的总和；[拉辛]{#g-eeh-s4-04}的天才就是他那一连串悲剧，在此之外一无所有；既然拉辛恰恰没有写出一部新的悲剧，为什么还要把写出一部新悲剧的可能性归诸拉辛呢？一个人投身于自己的生活，勾勒出自己的面貌，而在这幅面貌之外一无所有。诚然，对于一个生活失意的人来说，这种想法未免显得严酷。但另一方面，它也促使人们懂得：**唯有现实才算数**；梦想、等待与希望，只能把一个人界定为幻灭的梦、流产的希望、徒劳的等待——也就是说，只能从否定面而非肯定面去界定他们；不过，当我们说「你无非就是你的生活」时，这并不意味着艺术家只能单凭他的艺术作品来受评判；还有成千上万别的事情同样参与界定着他。我们想要说的是，一个人无非就是一连串的事业，他就是构成这些事业的总和、组织结构以及全部关系的整体。',
+        zh: '寂静主义，就是那些嘴上说着「别人能做到我做不到的事」的人所持的态度。我向诸位阐明的这一学说恰恰与寂静主义针锋相对，因为它宣称：**唯有在行动中才有现实**；不仅如此，它还更进一步补充道：人无非就是他的筹划，他唯有在实现自己的限度内才存在，因此，他无非就是他全部行动的总和，无非就是他的生活。由此我们便能理解，为什么我们的学说会让一部分人感到恐惧。因为他们往往只有一种办法来忍受自己的凄惨处境，那就是在心里想：「时运一直同我作对，我本来的价值远胜过我实际活成的样子；诚然，我未曾拥有过伟大的爱情或伟大的友谊，但那是因为我没有遇见配得上这份感情的男人或女人；我没有写出过非常出色的书，那是因为我没有闲暇去写；我没有可以倾心奉献的儿女，那是因为我没有找到那个能与我共度一生的人。因此，在我身上还留存着许许多多未曾动用却完全鲜活可行的禀赋、志趣与可能性，它们赋予了我一种单凭我那一连串外在行动根本推算不出来的价值。」然而在存在主义者看来，实际上除了被建构出来的爱情之外，再无别的爱情；除了在一段爱情中显现出来的爱的可能性之外，再无别的爱的可能性；除了在艺术作品中表达出来的天才之外，再无别的天才：普鲁斯特的天才就是普鲁斯特全部作品的总和；[拉辛]{#g-eeh-s4-04}的天才就是他那一连串悲剧，在此之外一无所有；既然拉辛恰恰没有写出一部新的悲剧，为什么还要把写出一部新悲剧的可能性归诸拉辛呢？一个人投身于自己的生活，勾勒出自己的面貌，而在这幅面貌之外一无所有。诚然，对于一个生活失意的人来说，这种想法未免显得严酷。但另一方面，它也促使人们懂得：**唯有现实才算数**；梦想、等待与希望，只能把一个人界定为幻灭的梦、流产的希望、徒劳的等待——也就是说，只能从否定面而非肯定面去界定他们；不过，当我们说「你无非就是你的生活」时，这并不意味着艺术家只能单凭他的艺术作品来受评判；还有成千上万别的事情同样参与界定着他。我们想要说的是，一个人无非就是一连串的事业，他就是构成这些事业的总和、组织结构以及全部关系的整体。',
         glosses: [
-          {
-            id: 'g-eeh-s4-03',
-            anchor: '普鲁斯特',
-            content:
-              '马塞尔·普鲁斯特（Marcel Proust，1871—1922），法国现代长篇小说家。他自 1909 年起潜心撰写的七卷本长篇小说《追寻逝去的时光》（À la recherche du temps perdu，1913—1927，末三卷为遗作），构成了其文学创作的总体。'
-          },
           {
             id: 'g-eeh-s4-04',
             anchor: '拉辛',
             content:
-              '让·拉辛（Jean Racine，1639—1699），十七世纪法国古典主义悲剧代表作家，著有《安德洛玛刻》（1667）、《布里塔尼居斯》（1669）、《贝蕾妮丝》（1670）、《费德尔》（1677）等剧。1677 年《费德尔》首演风波后，三十七岁的拉辛受任路易十四王室史官，此后长达十二年间搁笔不再创作世俗悲剧，仅在晚年应曼特农夫人之请为圣西尔贵族女子学校写下《以斯帖》（1689）与《阿达莉》（1691）两部宗教题材剧作。'
+              '让·拉辛（Jean Racine，1639—1699），法国古典主义悲剧家，著有《安德洛玛刻》《费德尔》等剧。1677 年《费德尔》首演后，三十七岁的拉辛出任路易十四王室史官，此后搁笔不再创作世俗悲剧，仅在晚年应曼特农夫人之请为圣西尔女校写下《以斯帖》（1689）与《阿达莉》（1691）两部圣经剧。'
           }
         ]
       },
@@ -161,7 +155,7 @@ export const conference2Sections: BookSection[] = [
             id: 'g-eeh-s4-05',
             anchor: '《自由之路》',
             content:
-              '法语 **Les Chemins de la Liberté**，萨特以二战前夕至法国沦陷为历史背景创作的多卷本长篇小说系列。就在本次讲演前一个月（1945 年 9 月），伽利玛出版社同时推出前两卷《理性时代》（L’Âge de raison）与《延缓》（Le Sursis），主人公哲学教师马蒂厄·德拉吕（Mathieu Delarue）在私人生活与时代危机面前的游移散漫，随即招致法国共产党报刊与天主教评论界的批评（第三卷《痛心疾首》出版于 1949 年，第四卷未竟遗稿后辑入七星文库本）。'
+              '萨特以二战前夕至法国沦陷为背景创作的多卷本小说（Les Chemins de la Liberté）。讲演前一个月（1945 年 9 月），前两卷《理性时代》与《延缓》同时出版（第三卷《痛心疾首》刊于 1949 年），书中主角哲学教师马蒂厄·德拉吕（Mathieu Delarue）优柔寡断的形象随即招致法共报刊与天主教评论界的指责。'
           }
         ]
       }

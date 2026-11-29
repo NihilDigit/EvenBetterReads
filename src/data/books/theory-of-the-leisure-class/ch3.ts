@@ -26,7 +26,7 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-01',
             anchor: '古老而不容置疑的惯例时效',
             content:
-              '英文法律与制度哲学术语 **prescription**（取得时效、古制积习），源于罗马法 **praescriptio longi temporis**（长期占有取得时效），原指某项权利、地役或占有状态因历时久远、未经异议而自动取得合法效力。十八世纪末埃德蒙·伯克在《法国革命论》（1790）中将其升华为保守主义宪政与财产秩序的基石，主张古老制度、门第特权与社会成见仅凭绵延数代的「惯例时效」即具神圣正当性；凡勃伦在全书中借用这一法学概念，专指早期掠夺时代的等级习俗经世代积淀后凝结为不证自明的道德公理。',
+              '英文法学与政治哲学术语 prescription（时效取得、古制积习）源于罗马法 praescriptio longi temporis（长期占有取得时效），原指权利或占有状态因历时久远、未经异议而自动取得合法效力。埃德蒙·伯克在《法国革命论》（1790）中将其升华为保守主义秩序的基石，主张古老门第与制度仅凭绵延数代的惯例时效即具正当性。',
           },
         ],
       },
@@ -48,13 +48,13 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-02',
             anchor: '崇高运思',
             content:
-              '语出英国浪漫主义诗人威廉·华兹华斯（William Wordsworth）撰于 1802 年 9 月的十四行诗《在伦敦写就》（"Written in London, September, 1802"，首句为 "O Friend! I know not which way I must look"），诗中慨叹英国社会追逐奢靡财富而丧失道德纯朴：「朴素生活与崇高运思已不复存在」（"Plain living and high thinking are no more"）。十九世纪英美绅士阶层常将「崇高运思」（high thinking）奉为精神教养的标语，同时将其建立在免除日常粗鄙劳作的物质闲暇之上。',
+              '语出英国诗人威廉·华兹华斯 1802 年 9 月所作十四行诗《写于伦敦》（Written in London, September, 1802），诗中慨叹英国社会追逐奢靡而丧却纯朴古风：「朴素生活与崇高运思已不复存在」（Plain living and high thinking are no more）。此后「朴素生活与崇高运思」成为英美教养阶层标榜精神清高的常用成语。',
           },
           {
             id: 'g-tlc-c3-03',
             anchor: '从古希腊哲学家的时代直到今天',
             content:
-              '古希腊哲学将自由公民的「闲暇」（希腊语 **scholē**，原意为免除生计劳作的自由支配时间，后引申为哲学探讨与讲学，系拉丁语 **schola** 及英文 **school** 的词源）同工匠农夫的谋生劳作严格对立。色诺芬《经济论》（第四章第 2—3 节）借苏格拉底之口断言，被称为「鄙俗手艺」（**banausikai**，源于 **baunos**「锻炉」，原指炉火旁熏烤使肢体弯曲变形的匠作）的技艺摧残工匠躯体并令灵魂萎靡，使其无暇顾及友朋与城邦；柏拉图在《理想国》与《法篇》（846d）中禁止公民经营百工技艺；亚里士多德更在《政治学》第一卷（1258b）、第七卷（1328b—1329a）与第八卷（1337b）中系统论证，唯有彻底免于必需生计劳作的「闲暇」方能孕育德性与参政能力，而一切服务于日常物质效用或受雇取酬的工匠、商贾与农夫皆因欠缺闲暇而不配享有理想城邦的公民资格。',
+              '古希腊语「闲暇」（scholē，系拉丁语 schola 与英语 school 的词源）本义即免于谋生劳作的自由时间。色诺芬《经济论》（4.2–3）称炉火手艺（banausikai）摧残躯体、令灵魂萎靡；柏拉图《法篇》（846d）严禁公民经营百工；亚里士多德《政治学》（1258b、1328b–1329a）更断言，唯有免于必需劳作的闲暇方能孕育德性与参政能力，工匠、商贾与农夫皆不宜享有理想城邦的公民权。',
           },
         ],
       },
@@ -91,19 +91,13 @@ export const tlcCh3Sections: BookSection[] = [
         num: '§ 09',
         original:
           'The normal and charac­teristic occupations of the class in this mature phase of its life history are in form very much the same as in its earlier days. These occupations are government, war, sports, and devout observances. Persons unduly given to difficult theoretical niceties may hold that these occupations are still incidentally and indirectly “productive”; but it is to be noted as decisive of the question in hand that the ordinary and ostensible motive of the leisure class in engaging in these occupations is assuredly not an increase of wealth by productive effort. At this as at any other cultural stage, government and war are, at least in part, carried on for the pecuniary gain of those who engage in them; but it is gain obtained by the honourable method of seizure and conversion. These occupations are of the nature of predatory, not of productive, employment. Something similar may be said of the chase, but with a difference. As the community passes out of the hunting stage proper, hunting gradually becomes differentiated into two distinct employments. On the one hand it is a trade, carried on chiefly for gain; and from this the element of exploit is virtually absent, or it is at any rate not present in a sufficient degree to clear the pursuit of the imputation of gainful industry. On the other hand, the chase is also a sport—an exercise of the predatory impulse simply. As such it does not afford any appreciable pecuniary incentive, but it contains a more or less obvious element of exploit. It is this latter development of the chase—purged of all imputation of handicraft—that alone is meritorious and fairly belongs in the scheme of life of the developed leisure class.',
-        zh: '这一阶级在其生活史的成熟阶段所从事的常规与典型职业，在形式上同其早期岁月大同小异。这些职业便是政务、战争、运动与虔敬仪轨。过分耽于繁难理论辨析的人或许会认为，这些职业在附带和间接意义上仍是「生产性的」；但对眼下问题具有决定意义而必须指出的一点在于，有闲阶级从事这些职业的通常与表面动机，断然不是借生产性劳作来增加财富。在这一阶段，正如在任何其他文化阶段一样，政务与战争至少有一部分是为了从事者的金钱利益而进行的；但那是通过[体面的攫取与据为己有之法]{#g-tlc-c3-04}所获致的利益。这些职业在性质上属于掠夺性职业，而非生产性职业。关于围猎也可以说出类似的话，只是略有一层差别。随着社群走出严格意义上的狩猎阶段，狩猎逐渐分化为两种截然不同的职业。一方面，它是一门主要为牟利而经营的行业；其中功勋的要素几乎荡然无存，或者无论如何也不足以洗刷这一行当所背负的营利产业之嫌。另一方面，[围猎也是一种运动]{#g-tlc-c3-05}——纯粹是掠夺冲动的操演。作为运动，它不提供任何可观的金钱诱因，却包含或多或少显而易见的功勋要素。唯有围猎的后一种发展形态——洗净了一切手艺劳作的嫌疑——才是值得嘉许的，也才名正言顺地属于成熟有闲阶级的生活体系。',
+        zh: '这一阶级在其生活史的成熟阶段所从事的常规与典型职业，在形式上同其早期岁月大同小异。这些职业便是政务、战争、运动与虔敬仪轨。过分耽于繁难理论辨析的人或许会认为，这些职业在附带和间接意义上仍是「生产性的」；但对眼下问题具有决定意义而必须指出的一点在于，有闲阶级从事这些职业的通常与表面动机，断然不是借生产性劳作来增加财富。在这一阶段，正如在任何其他文化阶段一样，政务与战争至少有一部分是为了从事者的金钱利益而进行的；但那是通过体面的强夺与侵占转化所获致的利益。这些职业在性质上属于掠夺性职业，而非生产性职业。关于围猎也可以说出类似的话，只是略有一层差别。随着社群走出严格意义上的狩猎阶段，狩猎逐渐分化为两种截然不同的职业。一方面，它是一门主要为牟利而经营的行业；其中功勋的要素几乎荡然无存，或者无论如何也不足以洗刷这一行当所背负的营利产业之嫌。另一方面，[围猎也是一种运动]{#g-tlc-c3-05}——纯粹是掠夺冲动的操演。作为运动，它不提供任何可观的金钱诱因，却包含或多或少显而易见的功勋要素。唯有围猎的后一种发展形态——洗净了一切手艺劳作的嫌疑——才是值得嘉许的，也才名正言顺地属于成熟有闲阶级的生活体系。',
         glosses: [
-          {
-            id: 'g-tlc-c3-04',
-            anchor: '体面的攫取与据为己有之法',
-            content:
-              '原文 **seizure and conversion** 系英美普通法财产与侵权法中的经典术语组：**seizure** 指凭实力直接夺占财物，**conversion**（侵占转用，源于古诺曼法语普通法诉状 **trover and conversion**）指未经所有人许可而将他人动产当作己物加以处分或据为己有。此处借严谨的私法侵占术语界定政务征敛与战争掠夺中的财富转移机制，与依靠工艺劳作创造物质增量的生产活动相对照。',
-          },
           {
             id: 'g-tlc-c3-05',
             anchor: '围猎也是一种运动',
             content:
-              '中世纪至近代欧洲王室与贵族通过严苛的《森林法》与《狩猎法》（如诺曼征服后英格兰王室划定御林，以及 1671 年英国《狩猎法》规定唯有年土地收益达一百英镑以上的自由保有地产主方准猎捕野味），将围猎（**the chase**）垄断为有闲阶级的等级特权，同时把平民为谋生果腹而设陷阱捕猎定性为卑贱的「偷猎」（poaching）罪行。哪怕猎获物本身具有食用价值，绅士围猎也必须配以猎犬队、猎号与繁复骑射礼仪，以证明其动机纯出消遣与勇武竞技而非生计贩卖。',
+              '中世纪至近代欧洲王室与贵族借《森林法》与《狩猎法》将围猎（the chase）垄断为等级特权：如诺曼征服后英格兰划定王室御林，1671 年英国《狩猎法》更规定唯有自由保有地产年收益满百镑者方准猎取野味，平民为果腹设套捕猎则定为「偷猎」（poaching）重罪。',
           },
         ],
       },
@@ -118,7 +112,7 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-06',
             anchor: '表征之表征即事物本身之表征',
             content:
-              '原文作拉丁逻辑格言 **Nota notae est nota rei ipsius**（直译为「属性之属性即事物本身之属性」或「标记之标记即原物之标记」），系经院逻辑学与近代传统逻辑中第一格三段论公理（**Dictum de omni et nullo**）的经典表述，经康德《逻辑学讲义》（1800）与约翰·斯图亚特·穆勒《逻辑体系》（1843 年，第二卷第二章，穆勒曾将其作为演绎推理基本公理详加辨析）广为流传。此处用来刻画社会观念中的符号替代机制：财富是社会地位的表征，免除劳动又是财富的表征，于是免除劳动本身便直接取代财富与实力，被认作高贵品格的固有表征。',
+              '拉丁逻辑格言 Nota notae est nota rei ipsius（直译为「属性之属性即事物本身之属性」或「标记之标记即原物之标记」），系传统逻辑第一格三段论公理的经典表述，经康德《逻辑学讲义》（1800）与约翰·斯图亚特·穆勒《逻辑体系》（1843 年，第二卷第二章）详加辨析而广为流传。',
           },
         ],
       },
@@ -133,13 +127,13 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-07',
             anchor: '某些波利尼西亚酋长',
             content:
-              '见英国伦敦传道会牧师威廉·埃利斯《波利尼西亚考察记》（William Ellis, **Polynesian Researches**，1829 年，第三卷第四章）、威廉·马里纳《汤加群岛土著志》（1817）及詹姆斯·乔治·弗雷泽《金枝》「禁忌与灵魂的危险」篇所载民族志记录：在塔希提、汤加与新西兰毛利社会中，最高世袭大酋长周身（尤其是头顶与双手）赋有极强的神圣「塔布」（**tapu** / **tabu**，波利尼西亚语「神圣不可触碰的巫术禁忌」，1777 年库克船长第三次太平洋航行日志将其引入英语）。若大酋长亲手触碰食物或食器，器皿与食物即刻染上致命巫术禁忌，常人误食必因极度恐惧而致病丧命；故每逢出巡或战乱而专职喂食侍从不在场时，大酋长纵使饥肠辘辘亦不敢以手取食，唯有背手俯身以口就食或宁肯忍饥挨饿。',
+              '见威廉·马里纳《汤加群岛土著志》（1817）、埃利斯《波利尼西亚考察记》（1829）及弗雷泽《金枝》「禁忌的行为」篇：在汤加与新西兰毛利社会中，最高大酋长头手所赋巫术禁忌（tapu）极强，凡亲手触碰之食器与食物即染致命禁忌，常人误触必因恐惧致病；故每逢出巡或战乱而专职喂食侍从不在场时，大酋长纵使饥饿亦不敢以手取食，只能背手俯身以口就食或忍饥挨饿。',
           },
           {
             id: 'g-tlc-c3-08',
             anchor: '最笃信基督的陛下',
             content:
-              '「最笃信基督的国王陛下」（拉丁语 **Rex Christianissimus**，法语 **Sa Majesté Très Chrétienne**）系罗马教廷自十五世纪路易十一时代起正式授予法兰西国王的专属世袭尊号。不过凡勃伦此处援引的「挪椅侍臣缺席致国王被壁炉烤死」掌故，实源自法国女作家奥诺瓦夫人（Madame d\'Aulnoy）《西班牙宫廷回忆录》（**Mémoires de la cour d\'Espagne**，1690 年）所载西班牙哈布斯堡王朝国王**腓力三世**（Philip III，1598—1621 在位）于 1621 年驾崩的著名宫廷轶事：相传腓力三世坐于炭火盆（brasero）旁批阅文书，炉火过旺炙烤头面，在场的阿尔瓦公爵（Duke of Alba）提醒温度过高，国王答称撤走火盆乃宫廷侍从官乌塞达公爵（Duke of Uceda）之专职；恰逢乌塞达公爵外出，廷臣无人敢越职撤走火盆或挪移御椅，腓力三世遂因严守宫廷礼法而受炙引发丹毒与高热不治身亡。十八至十九世纪英法启蒙文献传抄宫廷繁文缛节掌故时，常将马德里宫廷与法兰西波旁凡尔赛宫廷的寝殿侍奉规制混谈并举，遂衍生出「法兰西国王」之异文。',
+              '「最笃信基督的陛下」（Sa Majesté Très Chrétienne）系罗马教廷授予法兰西国王的专属尊号。但此处掌故实出自奥诺瓦夫人《西班牙宫廷回忆录》（1690）所传西班牙国王腓力三世（1621 年卒）轶事：相传其坐于炭火盆旁受炙，因专职撤盆的乌塞达公爵外出、廷臣无人敢越职代劳而染丹毒高热身亡；近代英法文献传抄时常将其误植于法国君主名下。',
           },
         ],
       },
@@ -155,7 +149,7 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-09',
             anchor: '莫为保全性命而丧却活着之根由',
             content:
-              '引自古罗马讽刺诗人**尤维纳利斯**（Juvenal，约 55—127 年）《讽刺诗集》第八首第 83—84 行（**Satirae** VIII.83–84）："Summum crede nefas animam praeferre pudori, / Et propter vitam vivendi perdere causas." 第八首开篇即质问「家谱世系有何用处？」（Stemmata quid faciunt?），全诗旨在批判罗马世袭贵族空仗祖宗雕像与显赫门第而道德败坏，劝诫真正的君子在暴君淫威下坚守斯多葛式的正义气节与道德廉耻（**pudor**），切勿为苟全性命而作伪证、失却生而为人的根本准则；此处将其移缀于波利尼西亚酋长与欧洲君主宁死不干粗活的礼法轶事之后，形成庄重原意与体统禁忌之间的冷峻错位。',
+              '引自古罗马诗人尤维纳利斯《讽刺诗集》第八首第 83—84 行（Satirae VIII.83–84）。该诗开篇即诘问「家谱世系有何用处？」（Stemmata quid faciunt?），批判罗马世袭贵族空仗先祖雕像而败德失行，劝诫君子在暴君淫威下宁死不作伪证，坚守道德廉耻（pudor）这一生而为人的根本准则。',
           },
         ],
       },
@@ -170,7 +164,7 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-10',
             anchor: '非生产性的时间消耗',
             content:
-              '凡勃伦对「闲暇」（**leisure**）的严格经济学技术界定。英文 **leisure** 经古法语 **leisir** 源自拉丁语 **licēre**（「获准、自由支配」，亦为 **licence** 词源）。在亚当·斯密《国富论》（第二篇第三章）以来的古典政治经济学中，贵族、官僚与家仆的活动因不凝结为可售物质商品而被划归「非生产性」领域；凡勃伦则剥离了日常语汇中「闲暇」所附带的生理休整、安宁静谧或懒散懈怠（indolence）色彩，专门将其界定为：为证明自身财力足以豁免生计劳作而进行的「非生产性的时间消耗」。',
+              '英文 leisure 经古法语 leisir 源自拉丁语 licēre（「获准、可自由支配」，亦为 licence 词源）。「非生产性」（non-productive）则沿用亚当·斯密《国富论》第二卷第三章的古典经济学范畴，原指家仆、官僚与贵族等不凝结为可售物质商品的活动。',
           },
         ],
       },
@@ -185,7 +179,7 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-11',
             anchor: '纹章图样',
             content:
-              '欧洲纹章学（**heraldry**）起源于十二世纪中叶十字军东征与骑士比武大会中覆面甲胄盾牌上的敌我识别徽记，至十五世纪定型为由君主特设的纹章院（如英格兰 1484 年设立的纹章院 College of Arms）严格垄断审定的世袭等级符号体系。盾徽的分区、色彩、扶盾兽与冠冕形制以专门的盎格鲁-诺曼古法语行话（blazon）编纂，唯有世袭贵族与获颁纹章的绅士（gentleman of coat-armour）方准佩用，是早期武功战利品演变为制度化身份徽记的典型形态。',
+              '欧洲纹章学（heraldry）起源于十二世纪十字军东征与骑士比武中覆面甲胄盾牌上的敌我识别标记，至十五世纪定型为由君主特设机构（如英格兰 1484 年设立的纹章院 College of Arms）垄断审定的世袭等级符号，以盎格鲁-诺曼古法语行话（blazon）编纂盾徽规制，唯贵族与获授纹章的绅士方准佩用。',
           },
         ],
       },
@@ -200,7 +194,7 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-12',
             anchor: '死语言与玄秘学问的知识',
             content:
-              '「死语言」（**dead languages**）指不再作为日常口语流通的古希腊语、古典拉丁语及希伯来语；直至十九世纪末，英美老牌公学与牛津、剑桥、耶鲁、哈佛等学院仍将拉丁与希腊文格律诗写作、古典句法（syntax）及音步韵律学（prosody）列为绅士博雅教育的核心门槛。英语拼写正字法（correct spelling）因历史语音演变与词源拼写脱节而极难仅凭自然口语掌握；「玄秘学问」（**occult sciences**）涵盖占星术、炼金术、神智学与秘传神学；连同家庭室内乐、车马舆服（equipage）规制以及纯种名犬与赛马的谱系选育，这些科目的共同经济学特征在于：习得过程需耗费漫长光阴与高昂学费，却毫无直接的工商业生产产值。',
+              '「死语言」（dead languages）指古希腊语、古典拉丁语及希伯来语；十九世纪末英美公学与牛津、剑桥、耶鲁等校仍将拉丁与希腊文格律写作、句法及音步诗律学（prosody）奉为绅士教育门槛。英语拼写因语音演变与词源拼写脱节而须经长期正字训练；「玄秘学问」（occult sciences）则涵盖占星术、炼金术与近代神智学。',
           },
         ],
       },
@@ -215,7 +209,7 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-13',
             anchor: '唯有在身份体制下才能充分繁茂滋长',
             content:
-              '「身份体制」（**régime of status**）借自英国历史法学家亨利·萨姆纳·梅因爵士（Sir Henry Sumner Maine）在《古代法》（**Ancient Law**，1861 年，第五章末段）中提出的著名法史公式：「迄今为止所有进步社会的运动，都是一场『从身份到契约』（from Status to Contract）的运动。」赫伯特·斯宾塞在《社会学原理》（1876—1896）中进一步将人类社会划分为以人身强制和等级服从为特征的「尚武型社会」（militant type，即身份体制）与以自愿契约合作为特征的「产业型社会」（industrial type，即契约体制）。此处用「身份体制」指称以前现代人身依附、主仆等级与强制支配为轴心的社会秩序。',
+              '「身份体制」（régime of status）借自英国历史法学家亨利·梅因《古代法》（Ancient Law，1861 年，第五章末段）的著名法史公式：「迄今为止所有进步社会的运动，都是一场『从身份到契约』（from Status to Contract）的运动。」',
           },
         ],
       },
@@ -230,7 +224,7 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-14',
             anchor: '象征性且程式化的遗存',
             content:
-              '「遗存」（**survivals**，旧译「文化残存」）系英国人类学家爱德华·伯内特·泰勒在《原始文化》（1871）中创立的演化人类学概念；关于日常致敬礼（salutation）源于臣服姿态缩影的系统考证，则见赫伯特·斯宾塞《社会学原理》第四编《礼仪制度》（**Ceremonial Institutions**，1879 年单行出版）。斯宾塞在该编论证：战败俘虏在胜利者面前五体投地、解甲裸露头颈任凭宰割的求饶动作，经漫长历史简化为下跪、叩首、鞠躬、屈膝礼与脱帽致敬（脱帽即卸除头盔放弃防御之遗存）；握手源于双方伸出无兵器的空手以示不作突袭；书信末尾自署「阁下卑微顺从的仆人」（Your humble and obedient servant）则是人身奴役效劳关系的语言遗存。',
+              '「遗存」（survivals）系泰勒《原始文化》（1871）创立的演化人类学术语；日常礼节源于臣服姿态的考证则见斯宾塞《社会学原理》第四卷《礼仪制度》（1879）：战俘解甲伏地求饶的动作简化为下跪、鞠躬、屈膝礼与脱帽致敬（卸盔之遗存），握手源于伸出空手以示无兵器，信末自署「阁下卑顺的仆人」则是人身依附关系的语言遗存。',
           },
         ],
       },
@@ -245,7 +239,7 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-15',
             anchor: '礼仪造就人',
             content:
-              '英国中世纪政治家、温彻斯特主教威克姆的威廉（William of Wykeham，1324—1404）所拟的家族箴言 **Manners makyth man**（早期现代英语第三人称单数词尾 -eth 常与复数主语连用），镌刻于他先后创办的英国古老贵族公学温彻斯特公学（Winchester College，1382 年创立）及牛津大学新学院（New College, Oxford，1379 年创立）校徽之上。温彻斯特公学早期兼收非世袭贵族出身的学子，此铭文原意在于宣示后天修习的礼法教养与举止（manners）足以跨越门第造就真正的绅士。',
+              '出自英国温彻斯特主教威克姆的威廉（William of Wykeham，1324—1404）所拟箴言 Manners makyth man（早期现代英语词尾 -eth 可配复数主语），镌刻于其创办的温彻斯特公学（1382）与牛津大学新学院（1379）校徽之上，原意在于宣示后天修习的礼法举止足以跨越世袭门第造就绅士。',
           },
         ],
       },
@@ -274,7 +268,7 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-16',
             anchor: '高贵门第与教养的切分式速成演化',
             content:
-              '原文 **syncopated evolution** 中的 **syncopated** 兼具古典音韵语法学（**syncope**，词中音节脱落压缩）与音乐学（切分节奏）双重隐喻，在十九世纪演化生物学中也对应胚胎发育中跳过若干中间祖先阶段的「简缩发育」（abridged development）。同句中的「势利攀附」（**snobbery**）自英国作家萨克雷 1848 年出版名著《势利眼集》（**The Book of Snobs**）后流行定型，专指新兴致富家族借严苛礼仪学校、家庭教师与社交操练，在一两代内压缩完成世袭贵族数代演化的社会攀升过程。',
+              '原文 syncopated evolution 中的 syncopated 兼取音韵学（词中音节脱落压缩）与音乐学（切分音）之义，在十九世纪演化生物学中也对应胚胎发育跳过若干祖先阶段的「简缩发育」。同句「势利攀附」（snobbery）自萨克雷《势利眼集》（The Book of Snobs，1848）问世后通行，专指新兴富户借礼仪操练攀附贵族门风。',
           },
         ],
       },
@@ -296,7 +290,7 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-17',
             anchor: '不为明日忧虑',
             content:
-              '语出钦定本《圣经》（King James Version）《马太福音》第 6 章第 34 节耶稣「登山宝训」原句："Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself."（所以，不要为明天忧虑，因为明天自有明天的忧虑。）原本劝谕信徒仰赖神恩、勿为衣食积攒世俗钱财的福音书训诫，在此被化用为顶级有闲阶级因坐拥充裕恒产而天然免于生计焦虑的从容气度。',
+              '出自英王钦定本《新约》〈马太福音〉第 6 章第 34 节耶稣「登山宝训」：「所以，不要为明天忧虑，因为明天自有明天的忧虑」（Take therefore no thought for the morrow），原系劝谕信徒仰赖天父供养、勿为地上衣食积攒钱财的训诫。',
           },
         ],
       },
@@ -318,7 +312,7 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-18',
             anchor: '例如在荷马时代',
             content:
-              '见《伊利亚特》第 23 卷第 702—705 行帕特洛克罗斯葬礼竞技会：阿喀琉斯为摔跤赛设定的头奖是一尊价值十二头公牛的大三脚鼎，安慰奖则是一名「精熟诸般女红技艺的女奴，众人估价抵四头公牛」；又见《奥德赛》第 1 卷第 430 行拉厄耳忒斯以二十头牛之价买下女奴欧律克勒亚。荷马家宅（oikos）中的劳动主力为战争掳获的女奴（希腊语 **dmōai**，源于 **damazō**「驯服、制服」）与男仆（**dmōes**），与牛群并列为衡量财富的核算尺度。同时，荷马时代恰处于贵族家眷尚未彻底免除手工技艺的早期阶段：《奥德赛》第 6 卷淮阿喀亚公主瑙西卡亲自驾骡车率侍女赴河畔踏洗全家衣裳，王后佩涅洛佩与阿勒忒皆率侍女昼夜纺纱织布，奥德修斯亦在第 5 卷亲手伐木造筏、第 23 卷自述削橄榄树桩镶金银象牙亲制婚床。',
+              '见《伊利亚特》第 23 卷第 702—705 行帕特洛克罗斯葬礼竞技会：阿喀琉斯为摔跤赛设定的头奖是一尊估值十二头公牛的大三脚鼎，次奖则是一名「精熟女红技艺的女奴，众人估价抵四头公牛」；又见《奥德赛》第 1 卷第 430 行拉厄耳忒斯以二十头牛之价买下女奴欧律克勒亚。荷马家宅中的女奴（dmōai，源出 damazō「制服」）与牛群并列为核算财富的价值尺度。',
           },
         ],
       },
@@ -354,7 +348,7 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-19',
             anchor: '跟班男仆与其他家仆应有的那种健壮体面的汉子',
             content:
-              '十八至十九世纪英美与欧陆豪门蓄养专职跟班男仆（**footmen**）与穿制服的随从（**lackeys**），专门负责在大门前迎宾、在宴席餐桌后肃立侍应，或成对站在华丽马车后踏板上随行示威。大宅招聘跟班男仆时普遍按身高与体格计酬（身高满六英尺、小腿肌肉匀称饱满以撑起及膝丝袜与马裤者薪资最高），并为其配发缀有家族纹章纽扣、金银饰带与扑粉假发的鲜艳「号衣」（英文 **livery**，源于古法语 **livree**，原指封建领主按季配发给家臣随从的定额衣食标识，后专指豪门仆役制服）。把原本最具农工重体力产出潜能的青壮男子成批抽离生产、专职站班示闲，直观展示了家主耗损时间与人力的财力。',
+              '十八至十九世纪欧美豪门专蓄跟班男仆（footmen），负责门厅迎宾、宴席侍立或成对站立于马车后踏板随行。大宅雇佣男仆普遍按身高与体格计酬（满六英尺、小腿匀称以撑起及膝丝袜与马裤者薪资最高），并配发缀家族纹章纽扣与扑粉假发的「号衣」（livery，源出古法语 livree，原指领主按季配发给家臣的定额衣食）。',
           },
         ],
       },
@@ -376,7 +370,7 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-20',
             anchor: '代理闲暇',
             content:
-              '凡勃伦自铸的核心理论术语（**vicarious leisure**）。英文 **vicarious** 源自拉丁语 **vicarius**（「替代者、代理人」，词根 **vicis** 意为「轮替、职位更迭」，天主教教阶中的「代牧」vicar 亦出于此），在基督教神学中素以「代赎受难」（vicarious atonement，基督替世人承受刑罚）最为人熟知。凡勃伦将其引入制度经济学，指主妇、侍从与家仆并非为了自身安逸，而是遵照门第的体面准则替家主消耗非生产性时间、演练繁缛仪节，使其耗费掉的光阴与精力按所有权或雇佣关系归算（impute）到家主名下，充当家主金钱实力的凭证。',
+              '原文作 vicarious leisure。英文 vicarious 源自拉丁语 vicarius（「替代者、代理人」，词根 vicis 意为「轮替」，教阶中的「代牧」vicar 同源），在英语传统中素以基督教神学「代赎论」（vicarious atonement，基督替世人承受刑罚）最为习见；后段动词「归算」（impute）亦借自新教神学将基督义行「归算」于信徒名下的教义术语。',
           },
         ],
       },
@@ -447,7 +441,7 @@ export const tlcCh3Sections: BookSection[] = [
             id: 'g-tlc-c3-21',
             anchor: '拜访、乘车兜风、俱乐部、缝纫聚会、运动、慈善团体',
             content:
-              '十九世纪末英美「镀金时代」（Gilded Age）中上层家庭严密的日常社交礼法清单：「拜访」（**calls**）指维多利亚与镀金时代主妇每周固定「会客日」（At-Home days）之间互递名片、限时十五至二十分钟的午后正式登门拜会，往来礼数如账簿结算般严格；「乘车兜风」（**drives**）指每日午后三至五时盛装乘坐马车在纽约中央公园或伦敦海德公园巡游亮相；「缝纫聚会」（**sewing-circles**）与「慈善团体」（**charity organisations**，如十九世纪七十年代起遍布英美都市的慈善组织协会 Charity Organisation Society）则是由有闲阶层女性主持、为教会义卖或贫民救济缝制衣物及募款的体面社交场合，以公益道德之名承载非生产性时间的公开展示。',
+              '十九世纪末英美中上层家庭的日常社交定例：「拜访」（calls）指主妇按每周固定「会客日」互递名片、限时约一刻钟的午后礼节性登门；「乘车兜风」（drives）指午后盛装乘马车在中央公园或海德公园巡游亮相；「缝纫聚会」与「慈善团体」（如慈善组织协会 Charity Organisation Society）则是由上流女性主持教会义卖女红与济贫募款的体面社交场合。',
           },
         ],
       },
