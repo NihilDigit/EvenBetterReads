@@ -148,7 +148,7 @@ async function prepareCoverFonts(dir: string): Promise<string[]> {
     join(process.cwd(), 'public/fonts/LXGWNeoZhiSong-subset.woff2'),
     join(process.cwd(), 'public/fonts/LXGWWenKai-subset.woff2')
   ];
-  for (const family of ['eb-garamond', 'jetbrains-mono']) {
+  for (const family of ['eb-garamond']) {
     const fontDir = new URL('./files/', import.meta.resolve(`@fontsource/${family}/400.css`));
     for (const file of readdirSync(fontDir)) {
       if (file.endsWith('.woff2')) sources.push(new URL(file, fontDir).href);
@@ -363,8 +363,7 @@ function buildBookEpubBuffer(book: BookMeta, fontFiles: string[]): { epubBuf: Bu
       loadSystemFonts: false,
       fontFiles,
       defaultFontFamily: 'LXGW Neo ZhiSong',
-      serifFamily: 'LXGW Neo ZhiSong',
-      monospaceFamily: 'JetBrains Mono'
+      serifFamily: 'LXGW Neo ZhiSong'
     }
   }).render();
   const coverJpg = Buffer.from(
