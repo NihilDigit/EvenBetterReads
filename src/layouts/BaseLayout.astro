@@ -76,13 +76,22 @@ const {
     </script>
     {
       preloadReadingFont && (
-        <link
-          rel="preload"
-          href="/fonts/LXGWNeoZhiSong-subset.woff2"
-          as="font"
-          type="font/woff2"
-          crossorigin
-        />
+        <>
+          <link
+            rel="preload"
+            href="/fonts/LXGWNeoZhiSong-subset.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+          />
+          <link
+            rel="preload"
+            href="/fonts/LXGWWenKai-subset.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+          />
+        </>
       )
     }
   </head>

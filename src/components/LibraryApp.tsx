@@ -264,7 +264,7 @@ export default function LibraryApp({ catalog }: LibraryAppProps) {
             </span>
           </a>
 
-          <div className={`flex items-center justify-end gap-2 ${isSearchOpen ? 'flex-1 sm:flex-initial' : 'shrink-0'}`}>
+          <div className={`flex items-center justify-end gap-1 ${isSearchOpen ? 'flex-1 sm:flex-initial' : 'shrink-0'}`}>
             {isSearchOpen ? (
               <div ref={searchWrapRef} className="flex-1 sm:flex-initial sm:w-[250px] md:w-[290px]">
                 <label className="relative flex items-center h-10 rounded-full bg-[var(--md-sys-color-surface-container-high)] focus-within:bg-[var(--md-sys-color-surface-container-lowest)] focus-within:ring-2 focus-within:ring-[var(--md-sys-color-primary)] pl-3.5 pr-2 gap-2 transition-all duration-200 cursor-text">
@@ -302,10 +302,9 @@ export default function LibraryApp({ catalog }: LibraryAppProps) {
                 }}
                 aria-label="搜索书目 (/ 或 Ctrl+K)"
                 title="搜索书目 (/ 或 Ctrl+K)"
-                className="h-10 w-10 sm:w-auto sm:px-3.5 rounded-full inline-flex items-center justify-center gap-1.5 text-xs font-medium bg-[var(--md-sys-color-surface-container)] hover:bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)] transition-colors cursor-pointer shrink-0"
+                className="w-10 h-10 rounded-full inline-flex items-center justify-center text-[var(--md-sys-color-on-surface-variant)] hover:bg-[var(--md-sys-color-surface-container-high)]/75 hover:text-[var(--md-sys-color-on-surface)] transition-colors cursor-pointer shrink-0"
               >
-                <Search className="w-4 h-4 text-[var(--md-sys-color-on-surface-variant)]" />
-                <span className="hidden sm:inline">搜索</span>
+                <Search className="w-[18px] h-[18px]" />
               </button>
             )}
 
@@ -317,18 +316,17 @@ export default function LibraryApp({ catalog }: LibraryAppProps) {
                 aria-expanded={appearanceOpen}
                 aria-label="主题色板与外观设置"
                 title="主题色板与外观设置"
-                className={`h-10 pl-2 pr-3 sm:pr-3.5 rounded-full inline-flex items-center gap-2 text-xs font-medium transition-colors cursor-pointer ${
+                className={`w-10 h-10 rounded-full inline-flex items-center justify-center transition-colors cursor-pointer ${
                   appearanceOpen
-                    ? 'bg-[var(--md-sys-color-secondary-container)] text-[var(--md-sys-color-on-secondary-container)]'
-                    : 'bg-[var(--md-sys-color-surface-container)] hover:bg-[var(--md-sys-color-surface-container-high)] text-[var(--md-sys-color-on-surface)]'
+                    ? 'bg-[var(--md-sys-color-secondary-container)]'
+                    : 'hover:bg-[var(--md-sys-color-surface-container-high)]/75'
                 }`}
               >
-                <FourColorSwatch quadrants={activePreset.quadrants} sizeClass="w-6 h-6" />
-                <span className="hidden sm:inline">{activePreset.label}</span>
+                <FourColorSwatch quadrants={activePreset.quadrants} sizeClass="w-5 h-5" />
               </button>
 
               {appearanceOpen && (
-                <div className="anim-m3e-dialog absolute right-0 mt-2 w-[284px] rounded-[24px] bg-[var(--md-sys-color-surface-container)] p-4 shadow-[var(--md-sys-elevation-3)] z-50">
+                <div className="anim-m3e-dialog absolute right-0 mt-2 w-[284px] max-h-[calc(100dvh-76px)] overflow-y-auto overscroll-contain rounded-[24px] bg-[var(--md-sys-color-surface-container)] p-4 shadow-[var(--md-sys-elevation-3)] z-50">
                   <M3AppearanceControls
                     palette={palette}
                     colorMode={colorMode}
@@ -400,21 +398,31 @@ export default function LibraryApp({ catalog }: LibraryAppProps) {
           </section>
         )}
 
-        {/* M3E 标准学科分类筛选栏 */}
+        {/* M3E Connected Button Group 学科分类筛选栏 */}
         <div className="flex items-center justify-between gap-4 flex-wrap">
           <div
             role="tablist"
             aria-label="按学科分类筛选"
-            className="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5"
+            className="inline-flex items-center gap-[2px] overflow-x-auto no-scrollbar max-w-full py-0.5"
           >
-            {filterKeys.map((key) => {
+            {filterKeys.map((key, idx) => {
               const selected = activeFilter === key;
+              const isFirst = idx === 0;
+              const isLast = idx === filterKeys.length - 1;
               const count =
                 key === 'ALL'
                   ? catalog.length
                   : key === 'READING'
                     ? readingCount
                     : (categoryCounts[key] ?? 0);
+
+              const shapeClass = selected
+                ? 'rounded-full'
+                : isFirst
+                  ? 'rounded-l-full rounded-r-[8px] active:rounded-r-[12px]'
+                  : isLast
+                    ? 'rounded-l-[8px] rounded-r-full active:rounded-l-[12px]'
+                    : 'rounded-[8px] active:rounded-[12px]';
 
               return (
                 <button
@@ -423,7 +431,7 @@ export default function LibraryApp({ catalog }: LibraryAppProps) {
                   role="tab"
                   aria-selected={selected}
                   onClick={() => setActiveFilter(key)}
-                  className={`h-9 px-3.5 rounded-[10px] inline-flex items-center gap-1.5 text-xs sm:text-[13px] font-medium shrink-0 transition-all duration-200 cursor-pointer ${
+                  className={`h-9 sm:h-10 px-3.5 sm:px-4 inline-flex items-center gap-1.5 text-xs sm:text-[13px] font-medium shrink-0 transition-[background-color,color,border-radius] duration-200 ease-[var(--md-sys-motion-spring-effects)] cursor-pointer ${shapeClass} ${
                     selected
                       ? 'bg-[var(--md-sys-color-secondary-container)] text-[var(--md-sys-color-on-secondary-container)]'
                       : 'bg-[var(--md-sys-color-surface-container-low)] text-[var(--md-sys-color-on-surface-variant)] hover:bg-[var(--md-sys-color-surface-container)] hover:text-[var(--md-sys-color-on-surface)]'

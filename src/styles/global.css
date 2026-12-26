@@ -431,6 +431,7 @@
   --ebr-argon-bg: color-mix(in srgb, #6366f1 14%, var(--md-sys-color-surface-container-high));
   --ebr-carbon-fg: var(--md-sys-color-primary);
   --ebr-carbon-bg: color-mix(in srgb, var(--md-sys-color-primary) 13%, var(--md-sys-color-surface-container-high));
+  --ebr-spread-paper: var(--md-sys-color-surface-container-lowest);
 }
 
 :root[data-theme='dark'] {
@@ -442,6 +443,7 @@
   --ebr-argon-bg: color-mix(in srgb, #818cf8 18%, var(--md-sys-color-surface-container-high));
   --ebr-carbon-fg: var(--md-sys-color-primary);
   --ebr-carbon-bg: color-mix(in srgb, var(--md-sys-color-primary) 16%, var(--md-sys-color-surface-container-high));
+  --ebr-spread-paper: var(--md-sys-color-surface-container-low);
 }
 
 :root {
@@ -578,6 +580,24 @@ body {
   contain: layout style;
 }
 
+.spread-flow article > header,
+.spread-flow h1,
+.spread-flow h2 {
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.spread-flow blockquote,
+.spread-flow .spread-keep-together {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.spread-flow .zh-prose {
+  orphans: 2;
+  widows: 2;
+}
+
 .tabular-nums-ui {
   font-variant-numeric: tabular-nums;
 }
@@ -645,6 +665,39 @@ body {
   }
 }
 
+@keyframes m3e-side-sheet-in {
+  from {
+    opacity: 0;
+    transform: translateX(36px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes m3e-left-sheet-in {
+  from {
+    opacity: 0;
+    transform: translateX(-36px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes m3e-popover-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
 .anim-m3e-enter {
   animation: m3e-enter-up 420ms var(--md-sys-motion-spring-spatial) both;
 }
@@ -657,10 +710,25 @@ body {
   animation: m3e-sheet-up 340ms var(--md-sys-motion-spring-spatial) both;
 }
 
+.anim-m3e-side-sheet {
+  animation: m3e-side-sheet-in 300ms var(--md-sys-motion-spring-spatial) both;
+}
+
+.anim-m3e-left-sheet {
+  animation: m3e-left-sheet-in 300ms var(--md-sys-motion-spring-spatial) both;
+}
+
+.anim-m3e-popover {
+  animation: m3e-popover-in 180ms var(--md-sys-motion-spring-effects) both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .anim-m3e-enter,
   .anim-m3e-dialog,
-  .anim-m3e-sheet {
+  .anim-m3e-sheet,
+  .anim-m3e-side-sheet,
+  .anim-m3e-left-sheet,
+  .anim-m3e-popover {
     animation: none !important;
   }
 }
