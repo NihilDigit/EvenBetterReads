@@ -24,8 +24,26 @@ import { aRoomOfOnesOwn } from './a-room-of-ones-own';
 import { theoryOfTheLeisureClass } from './theory-of-the-leisure-class';
 import { valuePriceAndProfit } from './value-price-and-profit';
 import { grundrisseAuswahl } from './grundrisse-auswahl';
+import { discoursDeLaServitudeVolontaire } from './discours-de-la-servitude-volontaire';
+import { questCeQuuneNation } from './quest-ce-quune-nation';
+import { onLiberty } from './on-liberty';
+import { discoursSurLinegalite } from './discours-sur-linegalite';
+import { kantGeschichtsphilosophie } from './kant-geschichtsphilosophie';
+import { thomasMannNovellen } from './thomas-mann-novellen';
+import { chekhovNovellas } from './chekhov-novellas';
+import { kleistNovellen } from './kleist-novellen';
+import { operetteMorali } from './operette-morali';
 
 export const books: BookMeta[] = [
+  operetteMorali,
+  kleistNovellen,
+  chekhovNovellas,
+  thomasMannNovellen,
+  kantGeschichtsphilosophie,
+  discoursSurLinegalite,
+  onLiberty,
+  questCeQuuneNation,
+  discoursDeLaServitudeVolontaire,
   valuePriceAndProfit,
   grundrisseAuswahl,
   rashomonShortStories,

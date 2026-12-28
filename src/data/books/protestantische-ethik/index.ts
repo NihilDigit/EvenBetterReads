@@ -1,4 +1,5 @@
 import type { BookMeta } from '../../../types/book';
+import { sectionVorbemerkung } from './vorbemerkung';
 import { section1 } from './section-1';
 import { section2 } from './section-2';
 import { section3 } from './section-3';
@@ -26,10 +27,11 @@ export const protestantischeEthik: BookMeta = {
   chapters: [
     {
       id: 'protestantische-ethik-ch1',
-      number: 'Hauptteile I & II',
-      titleOriginal: 'Das Problem & Die Berufsethik des asketischen Protestantismus',
-      titleZh: '问题与禁欲主义新教的职业伦理',
-      sections: [section1, section2, section3, section3b, section4]
+      number: 'Vorbemerkung & Hauptteile I–II',
+      titleOriginal:
+        'Vorbemerkung (1920), Das Problem & Die Berufsethik des asketischen Protestantismus',
+      titleZh: '《宗教社会学论文集》导言、问题与禁欲主义新教的职业伦理',
+      sections: [sectionVorbemerkung, section1, section2, section3, section3b, section4]
     }
   ]
 };

@@ -672,6 +672,216 @@ function renderCoverBySlug(slug: string, { bg, c1, c2, c3 }: CoverColors) {
         </svg>
       );
 
+    // 26. 论自愿奴役：庞大倒置僭主巨像悬于一枚微小可抽离的底部支点圆核之上
+    case 'discours-de-la-servitude-volontaire':
+      return (
+        <svg viewBox="0 0 200 280" className="w-full h-full block">
+          <rect x="0" y="0" width="200" height="280" fill={bg} />
+          <path
+            d={createRoundedPolygonPath(100, 108, 76, 3, 0.18, 90)}
+            fill={c1}
+            className="origin-[100px_108px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:-rotate-6 group-hover:-translate-y-1.5"
+          />
+          <rect x="34" y="218" width="132" height="28" rx="14" fill={c2} opacity="0.65" />
+          <circle
+            cx="100"
+            cy="196"
+            r="18"
+            fill={c3}
+            className="origin-[100px_196px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:translate-x-3"
+          />
+        </svg>
+      );
+
+    // 27. 什么是民族？：层叠向心的拱形记忆弧域与中央凝结的每日投票圆核
+    case 'quest-ce-quune-nation':
+      return (
+        <svg viewBox="0 0 200 280" className="w-full h-full block">
+          <rect x="0" y="0" width="200" height="280" fill={bg} />
+          <circle cx="100" cy="142" r="78" fill={c2} opacity="0.48" />
+          <path
+            d={createArchPath(48, 72, 104, 152, 26)}
+            fill={c1}
+            className="origin-[100px_148px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:scale-[1.03]"
+          />
+          <circle
+            cx="100"
+            cy="128"
+            r="26"
+            fill={c3}
+            className="origin-[100px_128px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:scale-115"
+          />
+        </svg>
+      );
+
+    // 28. 论自由：多数群体外环之中划出清晰界域、独立矗立的个体圆角柱核
+    case 'on-liberty':
+      return (
+        <svg viewBox="0 0 200 280" className="w-full h-full block">
+          <rect x="0" y="0" width="200" height="280" fill={bg} />
+          <circle
+            cx="100"
+            cy="140"
+            r="76"
+            fill={c2}
+            opacity="0.55"
+            className="origin-[100px_140px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:scale-105"
+          />
+          <circle cx="100" cy="140" r="50" fill={bg} />
+          <rect
+            x="78"
+            y="62"
+            width="44"
+            height="156"
+            rx="22"
+            fill={c1}
+            className="origin-[100px_140px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:-translate-y-2"
+          />
+          <circle cx="100" cy="86" r="12" fill={c3} />
+        </svg>
+      );
+
+    // 29. 论人类不平等的起源和基础：自然柔和的有机波瓣被锋利菱形圈地楔块切分
+    case 'discours-sur-linegalite':
+      return (
+        <svg viewBox="0 0 200 280" className="w-full h-full block">
+          <rect x="0" y="0" width="200" height="280" fill={bg} />
+          <path
+            d={createScallopPath(86, 118, 74, 58, 6, 15)}
+            fill={c2}
+            opacity="0.72"
+            className="origin-[86px_118px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:-rotate-8"
+          />
+          <path
+            d={createRoundedPolygonPath(118, 178, 64, 4, 0.16, 45)}
+            fill={c1}
+            className="origin-[118px_178px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:translate-x-2"
+          />
+          <circle cx="72" cy="198" r="18" fill={c3} />
+        </svg>
+      );
+
+    // 30. 何为启蒙？与历史政治哲学论集：十二瓣启蒙旭日升起于永久和平双拱基座之上
+    case 'kant-geschichtsphilosophie':
+      return (
+        <svg viewBox="0 0 200 280" className="w-full h-full block">
+          <rect x="0" y="0" width="200" height="280" fill={bg} />
+          <path
+            d={createScallopPath(100, 96, 52, 42, 12, 0)}
+            fill={c3}
+            className="origin-[100px_96px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:rotate-15 group-hover:-translate-y-1.5"
+          />
+          <path d={createArchPath(28, 146, 68, 102, 18)} fill={c1} />
+          <path d={createArchPath(104, 146, 68, 102, 18)} fill={c2} />
+        </svg>
+      );
+
+    // 31. 托尼奥·克勒格尔与威尼斯之死：北方方正拱门与南方水影菱波共映落日圆盘
+    case 'thomas-mann-novellen':
+      return (
+        <svg viewBox="0 0 200 280" className="w-full h-full block">
+          <rect x="0" y="0" width="200" height="280" fill={bg} />
+          <path d={createArchPath(34, 42, 74, 156, 18)} fill={c1} />
+          <circle
+            cx="132"
+            cy="112"
+            r="38"
+            fill={c3}
+            className="origin-[132px_112px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:-translate-y-2"
+          />
+          <rect
+            x="24"
+            y="186"
+            width="152"
+            height="58"
+            rx="24"
+            fill={c2}
+            opacity="0.82"
+            className="transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:translate-y-1.5"
+          />
+        </svg>
+      );
+
+    // 32. 第六病室与中篇小说三篇：冷峻竖格屏列、低垂暮色半圆与悬停微光
+    case 'chekhov-novellas':
+      return (
+        <svg viewBox="0 0 200 280" className="w-full h-full block">
+          <rect x="0" y="0" width="200" height="280" fill={bg} />
+          <path
+            d="M 28 212 A 72 72 0 0 1 172 212 Z"
+            fill={c2}
+            opacity="0.65"
+            className="origin-[100px_212px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:scale-105"
+          />
+          <rect x="40" y="42" width="22" height="196" rx="11" fill={c1} />
+          <rect x="89" y="42" width="22" height="196" rx="11" fill={c1} />
+          <rect x="138" y="42" width="22" height="196" rx="11" fill={c1} />
+          <circle
+            cx="100"
+            cy="92"
+            r="22"
+            fill={c3}
+            className="origin-[100px_92px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:scale-115"
+          />
+        </svg>
+      );
+
+    // 33. 米夏埃尔·科尔哈斯与智利地震：倾覆错位的断层岩块与直刺中轴的锋利法度尖锥
+    case 'kleist-novellen':
+      return (
+        <svg viewBox="0 0 200 280" className="w-full h-full block">
+          <rect x="0" y="0" width="200" height="280" fill={bg} />
+          <rect
+            x="22"
+            y="144"
+            width="86"
+            height="96"
+            rx="20"
+            transform="rotate(-10 65 192)"
+            fill={c2}
+            opacity="0.78"
+            className="origin-[65px_192px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:-rotate-4"
+          />
+          <rect
+            x="96"
+            y="162"
+            width="82"
+            height="86"
+            rx="20"
+            transform="rotate(12 137 205)"
+            fill={c1}
+            className="origin-[137px_205px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:rotate-6"
+          />
+          <path
+            d={createRoundedPolygonPath(100, 102, 54, 3, 0.14, -90)}
+            fill={c3}
+            className="origin-[100px_102px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:-translate-y-2"
+          />
+        </svg>
+      );
+
+    // 34. 道德小品：苍穹冷月高悬于暗夜深空，下方双圆剪影对坐清谈
+    case 'operette-morali':
+      return (
+        <svg viewBox="0 0 200 280" className="w-full h-full block">
+          <rect x="0" y="0" width="200" height="280" fill={bg} />
+          <circle
+            cx="100"
+            cy="92"
+            r="46"
+            fill={c3}
+            className="origin-[100px_92px] transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:scale-108"
+          />
+          <circle cx="118" cy="82" r="36" fill={bg} />
+          <path d={createArchPath(32, 168, 60, 82, 20)} fill={c1} />
+          <path
+            d={createArchPath(108, 182, 60, 68, 20)}
+            fill={c2}
+            className="transition-transform duration-500 ease-[var(--md-sys-motion-spring-spatial)] group-hover:-translate-y-1.5"
+          />
+        </svg>
+      );
+
     default:
       return (
         <svg viewBox="0 0 200 280" className="w-full h-full block">

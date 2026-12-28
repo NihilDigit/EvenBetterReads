@@ -548,7 +548,7 @@ function buildBookEpubBuffer(book: BookMeta, fontFiles: string[]): { epubBuf: Bu
     }
   } else if (book.slug === 'was-ist-metaphysik') {
     const lectureSecs = sectionFiles.slice(0, 3).map((s) => ({ id: s.id, href: s.href, title: s.title }));
-    const nachwortSec = sectionFiles[3];
+    const extraSecs = sectionFiles.slice(3);
     if (lectureSecs.length > 0) {
       tocTree.push({
         id: 'grp-vorlesung',
@@ -557,12 +557,18 @@ function buildBookEpubBuffer(book: BookMeta, fontFiles: string[]): { epubBuf: Bu
         children: lectureSecs
       });
     }
-    if (nachwortSec) {
-      tocTree.push({ id: nachwortSec.id, href: nachwortSec.href, title: nachwortSec.title });
+    for (const sec of extraSecs) {
+      tocTree.push({ id: sec.id, href: sec.href, title: sec.title });
     }
   } else if (book.slug === 'protestantische-ethik') {
-    const part1 = sectionFiles.slice(0, 3).map((s) => ({ id: s.id, href: s.href, title: s.title }));
-    const part2 = sectionFiles.slice(3).map((s) => ({ id: s.id, href: s.href, title: s.title }));
+    const hasVorbemerkung = sectionFiles[0]?.id === 'vorbemerkung';
+    if (hasVorbemerkung) {
+      const vb = sectionFiles[0];
+      tocTree.push({ id: vb.id, href: vb.href, title: vb.title });
+    }
+    const offset = hasVorbemerkung ? 1 : 0;
+    const part1 = sectionFiles.slice(offset, offset + 3).map((s) => ({ id: s.id, href: s.href, title: s.title }));
+    const part2 = sectionFiles.slice(offset + 3).map((s) => ({ id: s.id, href: s.href, title: s.title }));
     if (part1.length > 0) {
       tocTree.push({ id: 'grp-pe-1', href: part1[0].href, title: '第一卷：问题', children: part1 });
     }

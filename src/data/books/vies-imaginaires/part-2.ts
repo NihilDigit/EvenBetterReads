@@ -1,9 +1,15 @@
 import type { BookSection } from '../../../types/book';
 
-export const schwobPart2Sections: BookSection[] = [
+export const schwobPart2Sections: [
+  BookSection,
+  BookSection,
+  BookSection,
+  BookSection,
+  BookSection
+] = [
   {
     id: 'lucrece',
-    roman: 'IV',
+    roman: 'V',
     titleOriginal: 'Lucrèce — Poète',
     titleZh: '卢克莱修：诗人',
     blocks: [
@@ -99,7 +105,7 @@ export const schwobPart2Sections: BookSection[] = [
   },
   {
     id: 'petrone',
-    roman: 'V',
+    roman: 'VII',
     titleOriginal: 'Pétrone — Romancier',
     titleZh: '佩特罗尼乌斯：小说家',
     blocks: [
@@ -174,7 +180,7 @@ export const schwobPart2Sections: BookSection[] = [
   },
   {
     id: 'frate-dolcino',
-    roman: 'VI',
+    roman: 'IX',
     titleOriginal: 'Frate Dolcino — Hérétique',
     titleZh: '多尔奇诺修士：异端',
     blocks: [
@@ -232,7 +238,7 @@ export const schwobPart2Sections: BookSection[] = [
   },
   {
     id: 'paolo-uccello',
-    roman: 'VII',
+    roman: 'XI',
     titleOriginal: 'Paolo Uccello — Peintre',
     titleZh: '保罗·乌切洛：画家',
     blocks: [
@@ -308,7 +314,7 @@ export const schwobPart2Sections: BookSection[] = [
   },
   {
     id: 'burke-et-hare',
-    roman: 'VIII',
+    roman: 'XXII',
     titleOriginal: 'MM. Burke et Hare — Assassins',
     titleZh: '伯克与海尔先生：刺客',
     blocks: [

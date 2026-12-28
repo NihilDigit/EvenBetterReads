@@ -423,6 +423,132 @@ const BOOK_COVER_PALETTES: Record<string, DualCoverPalette> = {
       coverShapeSecondary: '#3A5675',
       coverShapeTertiary: '#F27D5C'
     }
+  },
+  'discours-de-la-servitude-volontaire': {
+    light: {
+      coverBg: '#F6E0D8',
+      coverShapePrimary: '#6F2722',
+      coverShapeSecondary: '#B86A5E',
+      coverShapeTertiary: '#D99E32'
+    },
+    dark: {
+      coverBg: '#321816',
+      coverShapePrimary: '#F29F96',
+      coverShapeSecondary: '#8A443B',
+      coverShapeTertiary: '#F0B952'
+    }
+  },
+  'quest-ce-quune-nation': {
+    light: {
+      coverBg: '#DDE5F6',
+      coverShapePrimary: '#243E73',
+      coverShapeSecondary: '#738EC4',
+      coverShapeTertiary: '#C95443'
+    },
+    dark: {
+      coverBg: '#17233B',
+      coverShapePrimary: '#9EB8F2',
+      coverShapeSecondary: '#3A5691',
+      coverShapeTertiary: '#EB7766'
+    }
+  },
+  'on-liberty': {
+    light: {
+      coverBg: '#D8EFEA',
+      coverShapePrimary: '#1A5752',
+      coverShapeSecondary: '#68A69E',
+      coverShapeTertiary: '#D98E2B'
+    },
+    dark: {
+      coverBg: '#152F2C',
+      coverShapePrimary: '#8CD4CA',
+      coverShapeSecondary: '#2C6E67',
+      coverShapeTertiary: '#F2AA4B'
+    }
+  },
+  'discours-sur-linegalite': {
+    light: {
+      coverBg: '#E3EED6',
+      coverShapePrimary: '#355A28',
+      coverShapeSecondary: '#7FA36E',
+      coverShapeTertiary: '#C96A3B'
+    },
+    dark: {
+      coverBg: '#1D2E18',
+      coverShapePrimary: '#A3D18E',
+      coverShapeSecondary: '#476E3A',
+      coverShapeTertiary: '#E88B5D'
+    }
+  },
+  'kant-geschichtsphilosophie': {
+    light: {
+      coverBg: '#EFE9D4',
+      coverShapePrimary: '#2B3E5E',
+      coverShapeSecondary: '#798CA8',
+      coverShapeTertiary: '#D4952A'
+    },
+    dark: {
+      coverBg: '#1F2633',
+      coverShapePrimary: '#A3BADB',
+      coverShapeSecondary: '#43587A',
+      coverShapeTertiary: '#EEB348'
+    }
+  },
+  'thomas-mann-novellen': {
+    light: {
+      coverBg: '#F6E5D4',
+      coverShapePrimary: '#26475E',
+      coverShapeSecondary: '#7495AB',
+      coverShapeTertiary: '#D97C3A'
+    },
+    dark: {
+      coverBg: '#1C2933',
+      coverShapePrimary: '#98C1DB',
+      coverShapeSecondary: '#3B607A',
+      coverShapeTertiary: '#F29A5C'
+    }
+  },
+  'chekhov-novellas': {
+    light: {
+      coverBg: '#E4E7EE',
+      coverShapePrimary: '#3B485E',
+      coverShapeSecondary: '#8895AB',
+      coverShapeTertiary: '#C98A4B'
+    },
+    dark: {
+      coverBg: '#1F242E',
+      coverShapePrimary: '#B0BED6',
+      coverShapeSecondary: '#51607A',
+      coverShapeTertiary: '#E3A76B'
+    }
+  },
+  'kleist-novellen': {
+    light: {
+      coverBg: '#F4DFD8',
+      coverShapePrimary: '#4A2B29',
+      coverShapeSecondary: '#9E6B64',
+      coverShapeTertiary: '#CC432E'
+    },
+    dark: {
+      coverBg: '#2B1A19',
+      coverShapePrimary: '#E3ABA5',
+      coverShapeSecondary: '#6E423D',
+      coverShapeTertiary: '#F06A56'
+    }
+  },
+  'operette-morali': {
+    light: {
+      coverBg: '#E3E0F5',
+      coverShapePrimary: '#2E2B5C',
+      coverShapeSecondary: '#7B77B0',
+      coverShapeTertiary: '#E0B44C'
+    },
+    dark: {
+      coverBg: '#1B1933',
+      coverShapePrimary: '#B8B4F2',
+      coverShapeSecondary: '#484480',
+      coverShapeTertiary: '#F5CD6B'
+    }
   }
 };
 
